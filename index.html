@@ -3,356 +3,1127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grafick Signs | Glow Sign Boards &amp; Shopfront Branding Studio in Hyderabad</title>
-<meta name="description" content="Grafick designs, manufactures and installs glow sign boards, ACP cladding, LED letters and 3D letter boards for shops across Hyderabad. 500+ projects, 4.9★ Google. Free site survey — call +91 77995 07023.">
+<title>Grafick Signs — Glow Sign Boards, ACP Facades &amp; LED Letters in Hyderabad</title>
+<meta name="description" content="Grafick is a signage and branding studio in Abids, Hyderabad. Glow sign boards, ACP facades, 3D LED channel letters, neon flex, sunboard and vinyl — designed, fabricated and installed from our own workshop. Free survey, indicative pricing, 1-year workmanship warranty.">
 <link rel="canonical" href="https://grafick.space/">
-<meta property="og:title" content="Grafick Signs — Hyderabad Signage &amp; Branding Studio">
-<meta property="og:description" content="Signs that make people stop, stare &amp; walk in. Glow boards, ACP cladding, LED letters — design to installation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314130F'/%3E%3Crect x='5' y='13' width='22' height='6' fill='%23F2C200'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4F0E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<link rel="icon" href="favicon.ico">
+<meta property="og:site_name" content="Grafick Signs">
+<meta property="og:title" content="Grafick Signs — Glow Sign Boards, ACP Facades &amp; LED Letters in Hyderabad">
+<meta property="og:description" content="We design, fabricate and install glow sign boards, ACP facades and LED letters for shops across Hyderabad. Built in our own Abids workshop, tested at night.">
+<meta property="og:url" content="https://grafick.space/">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grafick Signs — Signage &amp; Branding Studio, Hyderabad">
+<meta name="twitter:description" content="Glow sign boards, ACP facades and 3D LED channel letters — designed, fabricated and installed by one team in Hyderabad.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('grafick-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'night':'day');if(t==='night')document.documentElement.setAttribute('data-theme','night')}catch(e){}</script>
 <style>
 :root{
-  --bg:#0a090d; --panel:#121017; --panel2:#17141d;
-  --ink:#f6f2ec; --muted:#a49cad; --line:rgba(255,255,255,.08);
-  --pink:#ff4da6; --orange:#ff8f3f; --grad:linear-gradient(115deg,#ff4da6,#ff8f3f);
-  --glow:0 0 18px rgba(255,77,166,.55),0 0 60px rgba(255,143,63,.28);
-  --font:'Poppins',-apple-system,system-ui,sans-serif;
-  --serif:'Playfair Display',Georgia,serif;
+  --paper:#F4F0E8; --panel:#FBF8F2; --ink:#14130F; --muted:#6E6A60; --rule:#D9D2C4;
+  --amber:#F2C200; --amber-text:#7A5B00; --cta:#C2440F; --cta-hover:#A5370A; --cta-fg:#FFFFFF; --cta-ink:#A83A0B;
+  --on-amber:#14130F; --face:#EAE3D5;
+  --inv-bg:#14130F; --inv-fg:#F4F0E8; --inv-muted:#A9A396; --inv-rule:rgba(244,240,232,.18);
+  --font-display:'Anton','Arial Narrow',Impact,sans-serif;
+  --font-ui:'Instrument Sans','Segoe UI',system-ui,-apple-system,sans-serif;
+  --font-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,'Courier New',monospace;
+  --max:1280px; --gut:clamp(18px,4vw,48px); --sec:clamp(56px,7vw,112px);
+  --hdr:64px;
 }
-*{margin:0;padding:0;box-sizing:border-box}
+[data-theme="night"]{
+  --paper:#0B0B0C; --panel:#131315; --ink:#F4F1EA; --muted:#A09B90; --rule:#2A2A2C;
+  --amber:#FFC24B; --amber-text:#FFC24B; --cta:#FF6B35; --cta-hover:#FF8551; --cta-fg:#0B0B0C; --cta-ink:#FF6B35;
+  --on-amber:#0B0B0C; --face:#FFF3D6;
+  --inv-bg:#131315; --inv-fg:#F4F1EA; --inv-muted:#A09B90; --inv-rule:#2A2A2C;
+}
+*,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(900px 500px at 85% -5%,rgba(255,77,166,.10),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(255,143,63,.07),transparent 55%)}
-img{max-width:100%;display:block}
+body{
+  margin:0; background:var(--paper); color:var(--ink); overflow-x:hidden;
+  font:400 16px/1.6 var(--font-ui); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  transition:background-color .25s ease,color .25s ease;
+}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+img{max-width:100%}
 a{color:inherit}
-.wrap{max-width:1140px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
-.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
-.serif{font-family:var(--serif);font-style:italic;font-weight:500}
-/* ---------- nav ---------- */
-header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,9,13,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;gap:26px;max-width:1140px;margin:0 auto;padding:14px 22px}
-.logo{font-weight:800;font-size:21px;letter-spacing:.14em;text-decoration:none;display:flex;align-items:center;gap:9px}
-.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--grad);box-shadow:var(--glow)}
-.logo small{display:block;font-size:8.5px;letter-spacing:.42em;color:var(--muted);font-weight:600;margin-top:-4px}
-nav .links{display:flex;gap:22px;margin-left:auto;font-size:14px;font-weight:500}
-nav .links a{color:var(--muted);text-decoration:none;transition:color .2s}
-nav .links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease;cursor:pointer;border:none;font-size:15px}
-.btn-grad{background:var(--grad);color:#fff;padding:13px 26px;box-shadow:0 8px 26px rgba(255,90,120,.30)}
-.btn-grad:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(255,90,120,.42)}
-.btn-ghost{border:1.5px solid rgba(255,255,255,.25);color:var(--ink);padding:12px 25px;background:transparent}
-.btn-ghost:hover{border-color:var(--pink);box-shadow:0 0 20px rgba(255,77,166,.25);transform:translateY(-2px)}
-nav .btn{padding:10px 20px;font-size:13.5px}
-.nav-toggle{display:none}
+button{font:inherit;color:inherit}
+
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.mono{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.sec{padding:var(--sec) 0;border-top:1px solid var(--rule);scroll-margin-top:calc(var(--hdr) + 8px)}
+.sec-num{
+  font-family:var(--font-display);font-size:clamp(30px,4.4vw,56px);line-height:.86;
+  letter-spacing:-.01em;color:var(--muted);opacity:.5;display:block;
+}
+.eyebrow{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+.sec-head{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px 16px;align-items:start}
+.sec-head .h-txt{min-width:0}
+.sec-head h2{font-size:clamp(28px,4.6vw,44px);line-height:1.06;letter-spacing:-.02em;font-weight:600;margin-top:6px;text-wrap:balance}
+.sec-lede{font-size:16px;line-height:1.6;color:var(--muted);max-width:52ch;margin-top:16px}
+@media(max-width:899px){.sec-head .sec-lede{grid-column:1 / -1;margin-top:2px}}
+@media(min-width:900px){
+  .sec-head{grid-template-columns:92px minmax(0,1fr) minmax(0,320px);gap:0 36px}
+  .sec-lede{margin-top:0;padding-top:34px}
+}
+
+/* ---------- skip + focus ---------- */
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--ink);color:var(--paper);padding:14px 20px;font:500 13px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.skip:focus{left:8px;top:8px}
+a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--cta);outline-offset:3px;border-radius:1px}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;
+  font:600 15px/1 var(--font-ui);letter-spacing:.005em;text-decoration:none;border:1px solid transparent;
+  border-radius:2px;cursor:pointer;transition:background-color .18s,border-color .18s,color .18s,transform .12s}
+.btn:active{transform:translateY(1px)}
+.btn-cta{background:var(--cta);color:var(--cta-fg);border-color:var(--cta)}
+.btn-cta:hover{background:var(--cta-hover);border-color:var(--cta-hover)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.linkish{background:none;border:0;padding:10px 0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;color:var(--muted)}
+.linkish:hover{color:var(--ink)}
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:70;background:var(--paper);border-bottom:1px solid var(--rule)}
+.hdr-in{max-width:var(--max);margin:0 auto;padding:0 var(--gut);display:flex;align-items:center;gap:clamp(10px,2vw,28px);min-height:var(--hdr)}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1;flex-shrink:0;padding:8px 0}
+.brand-name{font-family:var(--font-display);font-size:22px;letter-spacing:.01em;line-height:.9}
+.brand-sub{font-family:var(--font-mono);font-size:8px;letter-spacing:.14em;color:var(--muted);margin-top:4px;font-weight:500}
+.nav-desk{display:none;gap:clamp(14px,1.8vw,26px);margin-left:auto;align-items:center}
+.nav-desk a{font:500 14px/1 var(--font-ui);text-decoration:none;padding:14px 0;border-bottom:1px solid transparent;transition:border-color .16s}
+.nav-desk a:hover{border-bottom-color:var(--ink)}
+.hdr-tools{display:flex;align-items:center;gap:clamp(8px,1.4vw,18px);margin-left:auto}
+.nav-desk + .hdr-tools{margin-left:0}
+.rocker{display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:0;cursor:pointer;min-height:44px;min-width:44px}
+.rocker-track{position:relative;width:44px;height:24px;border:1px solid var(--ink);background:var(--panel);border-radius:2px;display:block;transition:background-color .2s,border-color .2s}
+.rocker-knob{position:absolute;top:2px;left:2px;width:18px;height:18px;background:var(--ink);border-radius:1px;transition:transform .22s cubic-bezier(.4,0,.2,1),background-color .2s}
+[data-theme="night"] .rocker-track{background:var(--amber);border-color:var(--amber)}
+[data-theme="night"] .rocker-knob{transform:translateX(20px);background:var(--on-amber)}
+.rocker-label{font:500 10px/1 var(--font-mono);letter-spacing:.08em;color:var(--muted)}
+.hdr-cta{min-height:44px;padding:0 16px;font-size:13px;white-space:nowrap}
+.menu-btn{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:1px solid var(--ink);border-radius:2px;cursor:pointer}
+.menu-btn span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink)}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+[aria-expanded="true"] span{background:transparent}
+[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+.mob-panel{border-top:1px solid var(--rule);background:var(--panel);padding:8px var(--gut) 22px}
+.mob-panel a{display:flex;align-items:center;min-height:48px;text-decoration:none;font:500 17px var(--font-ui);border-bottom:1px solid var(--rule)}
+.mob-panel .mono{display:block;margin-top:16px;color:var(--muted);line-height:1.9}
+@media(min-width:760px){
+  .nav-desk{display:flex}
+  .menu-btn,.mob-panel{display:none}
+}
+@media(max-width:759px){
+  .hdr-cta{background:transparent;color:var(--cta-ink);border-color:var(--cta)}
+  .hdr-cta:hover{background:var(--cta);color:var(--cta-fg)}
+}
+@media(max-width:420px){
+  .brand-name{font-size:18px}
+  .brand-sub{display:none}
+  .rocker-label{display:none}
+  .hdr-in{gap:8px}
+  .hdr-cta{padding:0 10px}
+}
+
 /* ---------- hero ---------- */
-.hero{padding:150px 0 70px;position:relative}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
-.eyebrow::before{content:"";width:34px;height:1.5px;background:var(--grad)}
-h1{font-size:clamp(38px,6.4vw,74px);font-weight:800;line-height:1.06;letter-spacing:-.02em;max-width:830px}
-h1 .neon{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 0 14px rgba(255,77,166,.55)) drop-shadow(0 0 44px rgba(255,143,63,.30));animation:flicker 6s infinite}
-@keyframes flicker{0%,92%,96%,100%{opacity:1}94%{opacity:.72}95%{opacity:.95}}
-.hero p.lead{color:var(--muted);font-size:clamp(15.5px,2vw,18px);max-width:560px;margin:24px 0 34px}
-.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.play{display:inline-flex;align-items:center;gap:11px;color:var(--muted);text-decoration:none;font-size:14px;font-weight:500}
-.play .ring{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.22);display:grid;place-items:center;color:var(--pink);box-shadow:inset 0 0 12px rgba(255,77,166,.15)}
-.stats{display:flex;gap:44px;margin-top:52px;flex-wrap:wrap}
-.stat b{display:block;font-size:clamp(26px,3.4vw,38px);font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.stat span{font-size:13px;color:var(--muted);font-weight:500}
-.hero-visual{margin-top:60px;border-radius:24px;overflow:hidden;border:1px solid var(--line);position:relative;box-shadow:0 30px 90px rgba(255,77,166,.14),0 0 0 1px rgba(255,255,255,.03)}
-.hero-visual img{width:100%;height:auto}
-.hero-visual::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 90px rgba(255,77,166,.10);pointer-events:none}
-/* ---------- ticker ---------- */
-.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:70px 0 0;overflow:hidden;background:var(--panel)}
-.ticker-track{display:flex;gap:0;white-space:nowrap;animation:scroll 26s linear infinite;width:max-content}
-.ticker span{font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 26px;display:inline-flex;align-items:center;gap:26px}
-.ticker span::after{content:"✦";color:var(--orange);font-size:12px}
-@keyframes scroll{to{transform:translateX(-50%)}}
-/* ---------- sections ---------- */
-section{padding:96px 0}
-.sec-eyebrow{font-size:12px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--orange);margin-bottom:14px;display:flex;align-items:center;gap:10px}
-.sec-eyebrow::before{content:"";width:30px;height:1.5px;background:var(--grad)}
-h2{font-size:clamp(28px,4.4vw,46px);font-weight:800;letter-spacing:-.02em;line-height:1.12;max-width:640px}
-.sec-sub{color:var(--muted);max-width:520px;margin-top:16px;font-size:15.5px}
-/* services */
-.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:52px}
-.svc{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 24px;position:relative;overflow:hidden;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
-.svc:hover{transform:translateY(-6px);border-color:rgba(255,77,166,.45);box-shadow:0 16px 44px rgba(255,77,166,.16)}
-.svc .ico{width:46px;height:46px;border-radius:13px;background:rgba(255,77,166,.10);border:1px solid rgba(255,77,166,.25);display:grid;place-items:center;margin-bottom:18px;color:var(--pink)}
-.svc h3{font-size:16.5px;font-weight:700;margin-bottom:8px}
-.svc p{font-size:13.5px;color:var(--muted)}
-/* work */
-.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px}
-.work-item{border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative;background:var(--panel)}
-.work-item img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease}
-.work-item:hover img{transform:scale(1.05)}
-.work-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;background:linear-gradient(transparent,rgba(8,7,11,.92));font-size:13.5px;font-weight:600}
-.work-item figcaption em{font-style:normal;color:var(--orange);font-size:12px;display:block}
-/* demos band */
-.demos{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.demos-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
-.demo-thumbs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-.demo-thumbs a{border-radius:14px;overflow:hidden;border:1px solid var(--line);transition:transform .22s,box-shadow .22s}
-.demo-thumbs a:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(255,77,166,.2)}
-.demo-thumbs img{aspect-ratio:3/4;object-fit:cover;object-position:top;width:100%}
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px}
-.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 22px;position:relative}
-.step b{font-size:13px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.1em}
-.step h3{font-size:16px;margin:10px 0 8px;font-weight:700}
-.step p{font-size:13px;color:var(--muted)}
-/* why */
-.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
-.why-list{display:grid;gap:16px}
-.why-item{display:flex;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
-.why-item .tick{flex:none;width:38px;height:38px;border-radius:11px;background:rgba(255,143,63,.10);border:1px solid rgba(255,143,63,.3);display:grid;place-items:center;color:var(--orange)}
-.why-item h3{font-size:15.5px;font-weight:700;margin-bottom:5px}
-.why-item p{font-size:13.5px;color:var(--muted)}
-/* areas */
-.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
-.area{padding:9px 18px;border-radius:999px;border:1px solid var(--line);font-size:13.5px;font-weight:500;color:var(--muted);background:var(--panel);transition:all .2s}
-.area:hover{color:var(--ink);border-color:rgba(255,77,166,.5);box-shadow:0 0 16px rgba(255,77,166,.18)}
-/* voices */
-.voices-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px}
-.voice{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px 26px;position:relative}
-.voice .q{font-family:var(--serif);font-size:44px;line-height:1;color:var(--pink);opacity:.9}
-.voice p{margin:10px 0 18px;font-size:14.5px}
-.voice cite{font-style:normal;font-size:13px;font-weight:700;color:var(--orange)}
-.voice .stars{color:#f5a623;font-size:13px;letter-spacing:2px}
-/* cta */
-.cta-box{background:var(--panel);border:1px solid rgba(255,77,166,.3);border-radius:26px;padding:64px 44px;text-align:center;position:relative;overflow:hidden}
-.cta-box::before{content:"";position:absolute;inset:-40%;background:radial-gradient(600px 300px at 50% 120%,rgba(255,77,166,.16),transparent 60%);pointer-events:none}
-.cta-box h2{margin:0 auto}
-.cta-box .btns{display:flex;gap:14px;justify-content:center;margin-top:30px;flex-wrap:wrap}
-/* contact */
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
-.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px 26px}
-.contact-card h3{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);margin-bottom:12px;font-weight:700}
-.contact-card a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;display:block;margin-bottom:6px}
-.contact-card a:hover{color:var(--pink)}
-.contact-card p{color:var(--muted);font-size:14px}
-/* footer */
-footer{border-top:1px solid var(--line);padding:52px 0 110px;background:var(--panel)}
-.foot{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap}
-.foot .col h4{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-.foot .col a{display:block;color:var(--ink);opacity:.8;text-decoration:none;font-size:14px;margin-bottom:9px}
-.foot .col a:hover{opacity:1;color:var(--pink)}
-.foot-note{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-/* mobile bar + wa fab */
-.callbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:200;background:rgba(10,9,13,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px 14px;gap:10px}
-.callbar a{flex:1;text-align:center;padding:13px 8px;border-radius:14px;font-weight:700;font-size:14.5px;text-decoration:none}
-.callbar .c{background:var(--grad);color:#fff}
-.callbar .w{border:1.5px solid rgba(37,211,102,.5);color:#25d366}
-.fab{position:fixed;right:20px;bottom:24px;z-index:200;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.4);text-decoration:none;transition:transform .2s}
-.fab:hover{transform:scale(1.08)}
-@media(max-width:980px){
-  .work-grid,.voices-grid,.contact-grid{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .demos-inner,.why-grid{grid-template-columns:1fr}
+.hero{padding:clamp(22px,3vw,44px) 0 clamp(40px,5vw,76px)}
+.hero-top{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:end;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.hero-meta{display:none;text-align:right}
+@media(min-width:760px){
+  .hero-top{grid-template-columns:92px minmax(0,1fr) auto;gap:0 36px}
+  .hero-meta{display:block;color:var(--muted);font-size:10.5px}
 }
-@media(max-width:640px){
-  nav .links{display:none}
-  section{padding:70px 0}
-  .hero{padding:120px 0 50px}
-  .work-grid,.voices-grid,.contact-grid,.steps{grid-template-columns:1fr}
-  .callbar{display:flex}
-  .fab{bottom:84px}
-  footer{padding-bottom:130px}
-  .stats{gap:28px}
-  .cta-box{padding:44px 22px}
+.hero-h1{
+  font-family:var(--font-display);font-weight:400;text-transform:uppercase;
+  font-size:clamp(38px,8.4vw,124px);line-height:.92;letter-spacing:-.01em;
+  margin-top:clamp(20px,3vw,40px);text-wrap:balance;
 }
+.hero-h1 span{display:block}
+.hero-body{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(30px,4vw,44px);margin-top:clamp(24px,3.2vw,40px)}
+@media(min-width:900px){
+  .hero-body{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,4.4vw,64px);align-items:start}
+}
+.hero-sub{font-size:17px;line-height:1.62;max-width:46ch;color:var(--ink)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(22px,2.6vw,30px)}
+.hero-cta .btn{flex:0 1 auto}
+.hero-note{margin-top:20px;color:var(--muted);font-size:10.5px;line-height:1.7}
+
+.sheet{border:1px solid var(--rule);background:var(--panel);padding:clamp(14px,1.8vw,20px)}
+.sheet-top{display:flex;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--rule);color:var(--muted);font-size:9.5px}
+.elev-fig{padding-top:14px}
+.elev-fig + .elev-fig{border-top:1px solid var(--rule)}
+.fig-cap{color:var(--muted);font-size:9.5px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px}
+.sheet-cap{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);color:var(--muted);font-size:10px;line-height:1.65;letter-spacing:.06em}
+
+/* ---------- SVG elevations ---------- */
+.elev,.tex{display:block;width:100%;height:auto;overflow:visible}
+.elev .frame,.tex .fr{fill:none;stroke:var(--ink);stroke-width:1.4}
+.elev .lit,.tex .fc{fill:var(--face);transition:fill .45s ease,filter .45s ease}
+.elev .led,.tex .ln{fill:none;stroke:var(--muted);stroke-width:1}
+.elev .dim line,.tex .dm{stroke:var(--muted);stroke-width:1}
+.elev .wall{stroke:var(--ink);stroke-width:1.4}
+.elev .hatch{stroke:var(--muted);stroke-width:1}
+.elev .dim-txt,.tex .tt{fill:var(--muted);font-family:var(--font-mono);font-size:8.5px;letter-spacing:.08em;font-weight:500}
+.elev .letter{fill:none;stroke:var(--ink);stroke-width:16;stroke-linejoin:miter;stroke-linecap:butt;transition:stroke .45s ease}
+.elev .ret{fill:none;stroke:var(--rule);stroke-width:16;stroke-linejoin:miter;stroke-linecap:butt}
+.elev .neon,.tex .nfl{fill:none;stroke:var(--face);stroke-width:7;stroke-linecap:round;transition:stroke .45s ease}
+.halo{opacity:0;transition:opacity .5s ease}
+[data-theme="night"] .elev .lit,[data-theme="night"] .tex .fc{fill:#FFF3D6}
+[data-theme="night"] .elev .lit{filter:drop-shadow(0 0 12px rgba(255,204,140,.6))}
+[data-theme="night"] .tex .fc{filter:drop-shadow(0 0 8px rgba(255,204,140,.5))}
+[data-theme="night"] .elev .letter{stroke:#FFF3D6;filter:drop-shadow(0 0 10px rgba(255,204,140,.55))}
+[data-theme="night"] .elev .neon,[data-theme="night"] .tex .nfl{stroke:#FFF3D6;filter:drop-shadow(0 0 9px rgba(255,204,140,.7))}
+[data-theme="night"] .halo{opacity:.85}
+
+/* ---------- trust strip ---------- */
+.trust{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(38px,5vw,64px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.trust li{padding:14px 14px 14px 0;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.5}
+.trust li:nth-child(even){padding-left:14px;border-left:1px solid var(--rule)}
+.trust li:nth-child(n+3){border-top:1px solid var(--rule)}
+@media(min-width:760px){
+  .trust{grid-template-columns:repeat(4,1fr)}
+  .trust li{padding:16px 18px}
+  .trust li:first-child{padding-left:0}
+  .trust li:nth-child(n+3){border-top:0}
+  .trust li + li{border-left:1px solid var(--rule)}
+}
+
+/* ---------- sign yard entries ---------- */
+.yard{margin-top:clamp(32px,4vw,52px)}
+.entry{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:clamp(26px,3.4vw,40px) 0;border-top:1px solid var(--rule)}
+.entry:last-child{border-bottom:1px solid var(--rule)}
+.entry-board{background:var(--panel);border:1px solid var(--rule);padding:clamp(14px,2vw,22px);align-self:start}
+.entry-board .tex-cap{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-family:var(--font-mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.entry-kicker{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;color:var(--muted);font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.entry-body h3{font-size:clamp(23px,2.8vw,31px);line-height:1.12;letter-spacing:-.015em;font-weight:600;margin-top:10px;text-wrap:balance}
+.entry-body > p{font-size:15.5px;line-height:1.6;color:var(--muted);margin-top:12px;max-width:56ch}
+.spec{margin-top:20px}
+.spec-row{display:grid;grid-template-columns:1fr;gap:2px;padding:9px 0;border-top:1px solid var(--rule)}
+.spec-row:last-child{border-bottom:1px solid var(--rule)}
+.spec dt{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.6}
+.spec dd{margin:0;font-size:14px;line-height:1.5}
+@media(min-width:520px){
+  .spec-row{grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:baseline}
+}
+.rate{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-top:16px;font-family:var(--font-mono)}
+.rate b{font-size:13px;font-weight:500;letter-spacing:.04em}
+.rate .qual{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@media(min-width:860px){
+  .entry{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"board body";gap:clamp(30px,3.6vw,52px)}
+  .entry-board{grid-area:board}
+  .entry-body{grid-area:body}
+  .entry:nth-child(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"body board"}
+}
+
+/* ---------- estimator ---------- */
+.est{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,3vw,40px);margin-top:clamp(30px,4vw,48px)}
+@media(min-width:900px){.est{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4vw,64px);align-items:start}}
+.field{display:block;padding:16px 0;border-top:1px solid var(--rule)}
+.field:last-of-type{border-bottom:1px solid var(--rule)}
+.field-lab{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:var(--muted);font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+.field-lab b{font-size:12px;font-weight:500;color:var(--ink);letter-spacing:.04em}
+.selwrap{position:relative;margin-top:10px}
+.selwrap::after{content:"";position:absolute;right:14px;top:50%;width:8px;height:8px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+select{appearance:none;-webkit-appearance:none;width:100%;min-height:48px;padding:0 40px 0 14px;background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:2px;font:500 15px var(--font-ui);cursor:pointer}
+select:hover{border-color:var(--ink)}
+input[type="range"]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin-top:4px;cursor:pointer;touch-action:pan-y}
+input[type="range"]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--ink) 0 var(--p,50%),var(--rule) var(--p,50%) 100%)}
+input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-9px;background:var(--ink);border:2px solid var(--paper);border-radius:1px}
+input[type="range"]::-moz-range-track{height:2px;background:var(--rule)}
+input[type="range"]::-moz-range-progress{height:2px;background:var(--ink)}
+input[type="range"]::-moz-range-thumb{width:16px;height:16px;background:var(--ink);border:2px solid var(--paper);border-radius:1px}
+input[type="range"]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--cta)}
+input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--cta)}
+.scale{display:flex;justify-content:space-between;color:var(--muted);font-family:var(--font-mono);font-size:9px;letter-spacing:.08em;margin-top:-4px}
+.est-result{background:var(--panel);border:1px solid var(--rule);padding:clamp(18px,2.4vw,30px)}
+.res-lab{color:var(--muted);font-size:9.5px;display:flex;justify-content:space-between;gap:10px}
+.range-box{margin-top:10px;background:var(--amber);color:var(--on-amber);padding:14px 16px;border-radius:2px}
+.range{font-family:var(--font-mono);font-size:clamp(21px,3.1vw,30px);font-weight:500;letter-spacing:-.01em;line-height:1.2;display:block}
+.res-meta{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px;color:var(--muted);font-size:9.5px;font-family:var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+.res-meta b{color:var(--ink);font-weight:500}
+.minnote{margin-top:12px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--amber-text)}
+.notes{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule)}
+.notes li{position:relative;padding-left:16px;font-size:13px;line-height:1.55;color:var(--muted);margin-top:8px}
+.notes li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:1px;background:var(--muted)}
+.est-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:20px}
+.est-actions .btn{flex:1 1 auto}
+
+/* ---------- timeline ---------- */
+.tl{margin-top:clamp(28px,3.6vw,44px)}
+.tl li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:clamp(20px,2.4vw,28px) 0;border-top:1px solid var(--rule)}
+.tl li:last-child{border-bottom:1px solid var(--rule)}
+.tl-n{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:baseline}
+.tl-n b{color:var(--ink);font-weight:500}
+.tl h3{font-size:clamp(19px,2.1vw,23px);font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.tl p{font-size:15px;line-height:1.6;color:var(--muted);max-width:64ch}
+@media(min-width:760px){
+  .tl li{grid-template-columns:150px minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:baseline}
+}
+
+/* ---------- why ---------- */
+.why{display:grid;grid-template-columns:minmax(0,1fr);margin-top:clamp(28px,3.6vw,44px);border-top:1px solid var(--rule)}
+.why li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding:clamp(20px,2.4vw,26px) 0;border-bottom:1px solid var(--rule)}
+.why .num{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);padding-top:5px}
+.why h3{font-size:clamp(18px,2vw,21px);font-weight:600;letter-spacing:-.01em;line-height:1.25;max-width:34ch}
+.why p{font-size:14.5px;line-height:1.6;color:var(--muted);margin-top:8px;max-width:62ch}
+@media(min-width:860px){
+  .why{grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule)}
+  .why li{border-bottom:0;border-top:1px solid var(--rule)}
+  .why li:nth-child(n+1){border-top:0}
+  .why li:nth-child(even){padding-left:clamp(20px,3vw,44px);border-left:1px solid var(--rule)}
+  .why li:nth-child(n+3){border-top:1px solid var(--rule)}
+}
+
+/* ---------- demos ---------- */
+.demos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.6vw,22px);margin-top:clamp(26px,3.4vw,40px)}
+.demo{display:block;text-decoration:none}
+.demo-img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top center;background:var(--panel);border:1px solid var(--rule);transition:border-color .2s}
+.demo:hover .demo-img{border-color:var(--ink)}
+.demo:hover .demo-cap{color:var(--ink)}
+.demo-cap{display:block;margin-top:10px;color:var(--muted);font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;line-height:1.5;transition:color .2s}
+.demo-cta{margin-top:clamp(24px,3vw,34px);display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+
+/* ---------- areas ---------- */
+.areas{margin-top:clamp(26px,3.2vw,38px);font-family:var(--font-mono);font-size:12.5px;line-height:2.1;letter-spacing:.06em;text-transform:uppercase;columns:1;column-gap:clamp(24px,4vw,64px)}
+@media(min-width:640px){.areas{columns:2}}
+.areas span{color:var(--muted);padding:0 2px}
+.areas-note{margin-top:20px;font-size:15px;color:var(--muted);max-width:52ch}
+
+/* ---------- quotes ---------- */
+.quotes{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--rule)}
+.quote{padding:clamp(22px,2.8vw,32px) 0;border-bottom:1px solid var(--rule)}
+.stars{color:var(--amber);font-size:13px;letter-spacing:.16em;line-height:1}
+.quote blockquote{font-size:clamp(17px,2vw,19.5px);line-height:1.5;letter-spacing:-.005em;margin-top:12px;max-width:40ch;text-wrap:pretty}
+.quote figcaption{margin-top:14px;padding-top:10px;border-top:1px solid var(--rule);color:var(--muted);font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+@media(min-width:820px){
+  .quotes{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .quote{padding:clamp(22px,2.4vw,30px) clamp(20px,2.4vw,30px) clamp(22px,2.4vw,30px) 0;border-bottom:0}
+  .quote + .quote{padding-left:clamp(20px,2.4vw,30px);border-left:1px solid var(--rule)}
+  .quote:last-child{border-bottom:0}
+}
+
+/* ---------- faq ---------- */
+.faq{margin-top:clamp(26px,3.4vw,40px);border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{display:flex;align-items:center;gap:14px;padding:18px 0;min-height:56px;cursor:pointer;list-style:none;font:600 clamp(15.5px,1.7vw,17.5px)/1.35 var(--font-ui);letter-spacing:-.005em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .qn{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);font-weight:500;flex-shrink:0}
+.faq summary .qt{flex:1 1 auto;min-width:0}
+.faq summary .mk{font-family:var(--font-mono);font-size:16px;color:var(--muted);flex-shrink:0;width:16px;text-align:center;transition:color .16s}
+.faq summary:hover .mk{color:var(--ink)}
+.faq details[open] summary .mk::before{content:"–"}
+.faq details:not([open]) summary .mk::before{content:"+"}
+.faq .ans{padding:0 0 22px 44px}
+.faq .ans p{font-size:15px;line-height:1.65;color:var(--muted);max-width:68ch}
+
+/* ---------- closing ---------- */
+.close{background:var(--inv-bg);color:var(--inv-fg);border-top:1px solid var(--rule)}
+.close-in{padding:clamp(52px,6.5vw,96px) 0}
+.close h2{font-size:clamp(26px,4.6vw,46px);line-height:1.08;letter-spacing:-.02em;font-weight:600;max-width:20ch;text-wrap:balance}
+.close-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:clamp(24px,3vw,34px)}
+.close-tel{font-family:var(--font-mono);font-size:14px;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid var(--inv-rule);padding-bottom:3px}
+.close-tel:hover{border-bottom-color:var(--inv-fg)}
+.close-note{margin-top:22px;color:var(--inv-muted);font-size:10px}
+
+/* ---------- footer ---------- */
+.ftr{border-top:1px solid var(--rule);padding:clamp(38px,4.6vw,64px) 0 0}
+.ftr-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(26px,3.4vw,40px) 32px}
+@media(min-width:640px){.ftr-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.ftr-grid{grid-template-columns:1.5fr 1fr 1fr 1.25fr}}
+.ftr-brand .brand-name{font-size:26px}
+.ftr-brand p{margin-top:12px;font-size:14px;line-height:1.6;color:var(--muted);max-width:34ch}
+.ftr address{font-style:normal;margin-top:12px;font-size:13.5px;line-height:1.7;color:var(--muted)}
+.ftr h4{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.ftr ul{margin-top:4px}
+.ftr li a,.ftr li span{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:14.5px;line-height:1.4;transition:color .16s}
+.ftr li a:hover{text-decoration:underline;text-underline-offset:3px}
+.ftr .tel{font-family:var(--font-mono);font-size:13px;letter-spacing:.04em}
+.ftr-btm{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:clamp(32px,4vw,52px);padding:18px 0;border-top:1px solid var(--rule);color:var(--muted);font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- persistent UI ---------- */
+.mobar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:flex;border-top:1px solid var(--rule);background:var(--panel);padding-bottom:env(safe-area-inset-bottom)}
+.mobar a{flex:1 1 50%;min-height:48px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.mobar .c{border-right:1px solid var(--rule);color:var(--ink)}
+.mobar .w{background:var(--cta);color:var(--cta-fg)}
+.wm{position:fixed;left:12px;bottom:14px;z-index:75;text-decoration:none;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:7px 10px;transition:color .16s,border-color .16s}
+.wm:hover{color:var(--ink);border-color:var(--ink)}
+@media(max-width:759px){body{padding-bottom:48px}}
+@media(min-width:760px){.mobar{display:none}}
+@media(max-width:759px){.wm{bottom:78px}}
+@media(max-width:360px){
+  .hdr-in{padding:0 12px;gap:6px}
+  .hdr-cta{font-size:12px;padding:0 8px;min-height:42px}
+  .brand-name{font-size:17px}
+  :root{--gut:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header>
-<nav>
-  <a class="logo" href="/">GRAFICK<small>SIGNS &middot; WEBSITES</small></a>
-  <div class="links">
-    <a href="#services">Services</a>
-    <a href="#work">Work</a>
-    <a href="/demos/">Demos</a>
-    <a href="#process">Process</a>
-    <a href="#contact">Contact</a>
+<header class="hdr" data-od-id="site-header">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Grafick Signs, home">
+      <span class="brand-name">GRAFICK</span>
+      <span class="brand-sub">SIGNAGE · HYDERABAD</span>
+    </a>
+    <nav class="nav-desk" aria-label="Primary">
+      <a href="#sign-yard">Sign yard</a>
+      <a href="#estimate">Estimate</a>
+      <a href="#process">Process</a>
+      <a href="#demos">Demos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hdr-tools">
+      <button class="rocker" id="themeBtn" type="button" role="switch" aria-checked="false" aria-label="Night mode">
+        <span class="rocker-track" aria-hidden="true"><span class="rocker-knob"></span></span>
+        <span class="rocker-label" id="themeLabel">DAY</span>
+      </button>
+      <a class="btn btn-cta hdr-cta" data-od-id="header-cta" href="https://wa.me/917799507023?text=Hi%20Grafick%2C%20I%20need%20a%20quote%20for%20a%20new%20sign%20board">WhatsApp quote</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobilePanel" aria-label="Open menu"><span aria-hidden="true"></span></button>
+    </div>
   </div>
-  <a class="btn btn-grad" href="https://wa.me/917799507023?text=Hi%20Grafick%2C%20I%20need%20a%20quote%20for%20signage" target="_blank" rel="noopener">Get a Quote</a>
-</nav>
+  <div class="mob-panel" id="mobilePanel" hidden>
+    <nav aria-label="Mobile">
+      <a href="#sign-yard">Sign yard</a>
+      <a href="#estimate">Estimate</a>
+      <a href="#process">Process</a>
+      <a href="#demos">Demos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="mono">Abids, Hyderabad · Mon–Sat 10:00–20:00<br>+91 77995 07023</span>
+  </div>
 </header>
 
-<main>
-<section class="hero">
-<div class="wrap">
-  <span class="eyebrow">Hyderabad &mdash; signage &amp; branding studio</span>
-  <h1>Signs that make people stop, stare &amp; <span class="neon">walk in.</span></h1>
-  <p class="lead">Glow sign boards, ACP cladding, LED letters &amp; full shopfront branding &mdash; designed, manufactured and installed by our own team. 500+ shops, 10+ years.</p>
-  <div class="hero-ctas">
-    <a class="btn btn-grad" href="https://wa.me/917799507023?text=Hi%20Grafick%2C%20I%20need%20a%20quote%20for%20signage" target="_blank" rel="noopener">Get free quote on WhatsApp</a>
-    <a class="btn btn-ghost" href="tel:+917799507023">Call +91 77995 07023</a>
-    <a class="play" href="#work"><span class="ring">&#9654;</span> See our work</a>
-  </div>
-  <div class="stats">
-    <div class="stat"><b>500+</b><span>Projects delivered</span></div>
-    <div class="stat"><b>10+</b><span>Years experience</span></div>
-    <div class="stat"><b>4.9&#9733;</b><span>Google rating</span></div>
-    <div class="stat"><b>Free</b><span>Site survey</span></div>
-  </div>
-  <div class="hero-visual"><img src="assets/hero-glow-sign.webp" alt="Illuminated 3D letter glow sign on a shopfront at night by Grafick" width="1440" height="810"></div>
-</div>
-</section>
+<main id="main">
 
-<div class="ticker" aria-hidden="true">
-<div class="ticker-track">
-  <span>Glow Sign Boards</span><span>ACP Cladding</span><span>LED Letters</span><span>Neon Boards</span><span>3D Letter Boards</span><span>Flex &amp; Sunboards</span><span>Window Graphics</span><span>Digital Screens</span><span>Shop Websites</span>
-  <span>Glow Sign Boards</span><span>ACP Cladding</span><span>LED Letters</span><span>Neon Boards</span><span>3D Letter Boards</span><span>Flex &amp; Sunboards</span><span>Window Graphics</span><span>Digital Screens</span><span>Shop Websites</span>
-</div>
-</div>
+  <!-- ============ 01 HERO ============ -->
+  <section class="hero" id="top" data-od-id="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <span class="sec-num" aria-hidden="true">01</span>
+        <p class="eyebrow">Abids · Hyderabad · Est. 2014</p>
+        <p class="hero-meta mono">Board fabrication · installation · night test</p>
+      </div>
 
-<section id="services">
-<div class="wrap">
-  <span class="sec-eyebrow">What we do</span>
-  <h2>Everything your shopfront needs, <span class="serif g">under one roof</span></h2>
-  <p class="sec-sub">From the first glow board to full ACP cladding &mdash; design, manufacturing and installation, all handled by our own team.</p>
-  <div class="svc-grid">
-    <div class="svc"><div class="ico">&#9788;</div><h3>Glow Sign Boards</h3><p>Backlit acrylic boards that stay bright from dusk to late night.</p></div>
-    <div class="svc"><div class="ico">&#9635;</div><h3>ACP Cladding &amp; Facades</h3><p>Aluminium composite cladding that gives a plain front a premium face.</p></div>
-    <div class="svc"><div class="ico">&#10022;</div><h3>LED Letter &amp; Neon Boards</h3><p>Energy-efficient LED letters and neon-style tubes in any colour.</p></div>
-    <div class="svc"><div class="ico">&#9646;</div><h3>Flex &amp; Sunboards</h3><p>High-print flex and sunboard panels for offers, menus and launches.</p></div>
-    <div class="svc"><div class="ico">&#10070;</div><h3>3D Letter Boards</h3><p>Built-up channel letters with depth, shadow and clean finishing.</p></div>
-    <div class="svc"><div class="ico">&#9673;</div><h3>Vinyl &amp; Window Graphics</h3><p>Frosted film, one-way vision and decals for glass doors and windows.</p></div>
-    <div class="svc"><div class="ico">&#9873;</div><h3>Banners &amp; Standees</h3><p>Roll-up standees and vinyl banners for events, sales and launches.</p></div>
-    <div class="svc"><div class="ico">&#9878;</div><h3>Nameplates &amp; Cabin Signs</h3><p>Brushed, acrylic or engraved plates for offices, cabins and doors.</p></div>
-  </div>
-</div>
-</section>
+      <h1 class="hero-h1"><span>Your shop is</span><span>invisible after 7 p.m.</span></h1>
 
-<section id="work" style="padding-top:0">
-<div class="wrap">
-  <span class="sec-eyebrow">Our work</span>
-  <h2>Shopfronts we have <span class="serif g">dressed up</span></h2>
-  <div class="work-grid">
-    <figure class="work-item"><img src="assets/work-salon.webp" alt="Glow sign board for a salon in Hyderabad" loading="lazy"><figcaption>Glow Sign Board<em>Salon &middot; Hyderabad</em></figcaption></figure>
-    <figure class="work-item"><img src="assets/work-dental.webp" alt="3D letter sign for a dental clinic in Hyderabad" loading="lazy"><figcaption>3D Letter Sign<em>Dental clinic &middot; Hyderabad</em></figcaption></figure>
-    <figure class="work-item"><img src="assets/work-cafe.webp" alt="Neon sign board for a cafe in Hyderabad" loading="lazy"><figcaption>Neon Sign Board<em>Cafe &middot; Hyderabad</em></figcaption></figure>
-    <figure class="work-item"><img src="assets/work-boutique.webp" alt="Backlit board for a boutique in Hyderabad" loading="lazy"><figcaption>Backlit Board<em>Boutique &middot; Hyderabad</em></figcaption></figure>
-    <figure class="work-item"><img src="assets/work-kirana.webp" alt="Shop board for a kirana store in Hyderabad" loading="lazy"><figcaption>Shop Board<em>Kirana &middot; Hyderabad</em></figcaption></figure>
-    <figure class="work-item"><img src="assets/work-bakery.webp" alt="Signage for a bakery in Hyderabad" loading="lazy"><figcaption>Flex &amp; Letter Sign<em>Bakery &middot; Hyderabad</em></figcaption></figure>
-  </div>
-</div>
-</section>
+      <div class="hero-body">
+        <div class="hero-copy">
+          <p class="hero-sub">We design, fabricate and install glow sign boards, ACP facades and LED letters for shops across Hyderabad. Built in our own workshop, tested at night, handed over with a warranty card.</p>
+          <div class="hero-cta">
+            <a class="btn btn-cta" data-od-id="hero-cta-whatsapp" href="https://wa.me/917799507023?text=Hi%20Grafick%2C%20I%20need%20a%20quote%20for%20a%20new%20sign%20board">Get a quote on WhatsApp</a>
+            <a class="btn btn-ghost" href="tel:+917799507023">Call +91 77995 07023</a>
+          </div>
+          <p class="hero-note mono">Free survey · no obligation · reply usually within the hour</p>
+        </div>
 
-<section class="demos" id="demos">
-<div class="wrap demos-inner">
-  <div>
-    <span class="sec-eyebrow">Free demo websites</span>
-    <h2>See a website we built free <span class="serif g">for shops like yours</span></h2>
-    <p class="sec-sub">Real Hyderabad shops — salons, clinics, cafés, boutiques — with their real reviews on Google. Yours could be next, free to preview.</p>
-    <p style="margin-top:26px"><a class="btn btn-grad" href="/demos/">Browse all demos &rarr;</a></p>
-  </div>
-  <div class="demo-thumbs">
-    <a href="/demos/kristy/" target="_blank" rel="noopener"><img src="/demos/_thumbs/kristy.jpg?v=2" alt="Kristy Salon demo website" loading="lazy"></a>
-    <a href="/demos/isha/" target="_blank" rel="noopener"><img src="/demos/_thumbs/isha.jpg?v=2" alt="ISHA Dental demo website" loading="lazy"></a>
-    <a href="/demos/fashion-passion/" target="_blank" rel="noopener"><img src="/demos/_thumbs/fashion-passion.jpg?v=2" alt="Fashion Passion One Gram Gold demo website" loading="lazy"></a>
-  </div>
-</div>
-</section>
+        <div class="hero-right">
+          <div class="sheet" data-od-id="hero-elevations">
+            <div class="sheet-top mono"><span>Board elevations</span><span>Scale 1:48</span></div>
 
-<section id="process">
-<div class="wrap">
-  <span class="sec-eyebrow">How it works</span>
-  <h2>Four steps from shop to <span class="serif g">sign-off</span></h2>
-  <div class="steps">
-    <div class="step"><b>STEP 01</b><h3>Free site survey</h3><p>We measure your frontage, check the wiring and photograph the elevation — no charge.</p></div>
-    <div class="step"><b>STEP 02</b><h3>3D design proof</h3><p>You see the board on your own shopfront before anything is cut or painted.</p></div>
-    <div class="step"><b>STEP 03</b><h3>In-house manufacturing</h3><p>Cutting, bending, wiring and finishing happen in our own workshop.</p></div>
-    <div class="step"><b>STEP 04</b><h3>Installation + warranty</h3><p>Our team installs and tests the board at night — then hands over the warranty card.</p></div>
-  </div>
-</div>
-</section>
+            <figure class="elev-fig">
+              <figcaption class="fig-cap mono"><span>GN-01 / Backlit acrylic</span><span>3'-0" × 12'-0"</span></figcaption>
+              <svg class="elev" viewBox="0 0 440 176" role="img" aria-label="Elevation drawing of a backlit acrylic glow board, twelve feet wide by three feet high">
+                <defs><filter id="glowA" x="-25%" y="-60%" width="150%" height="220%"><feGaussianBlur stdDeviation="10"/></filter></defs>
+                <g class="dim"><line x1="52" y1="34" x2="404" y2="34"/><line x1="52" y1="27" x2="52" y2="41"/><line x1="404" y1="27" x2="404" y2="41"/></g>
+                <text class="dim-txt" x="228" y="25" text-anchor="middle">12'-0"</text>
+                <g class="dim"><line x1="34" y1="58" x2="34" y2="146"/><line x1="27" y1="58" x2="41" y2="58"/><line x1="27" y1="146" x2="41" y2="146"/></g>
+                <text class="dim-txt" transform="rotate(-90 18 102)" x="18" y="102" text-anchor="middle">3'-0"</text>
+                <g class="halo" filter="url(#glowA)"><rect x="58" y="62" width="344" height="80" fill="#FFD79B"/></g>
+                <rect class="frame" x="52" y="58" width="352" height="88"/>
+                <rect class="lit" x="62" y="68" width="332" height="68"/>
+                <g class="led"><rect x="78" y="128" width="34" height="2.5"/><rect x="150" y="128" width="34" height="2.5"/><rect x="222" y="128" width="34" height="2.5"/><rect x="294" y="128" width="34" height="2.5"/></g>
+              </svg>
+            </figure>
 
-<section id="why" style="padding-top:0">
-<div class="wrap why-grid">
-  <div>
-    <span class="sec-eyebrow">Why Grafick</span>
-    <h2>Why shops in Hyderabad <span class="serif g">pick us</span></h2>
-    <p class="sec-sub">No middlemen, no surprise sub-contractors. One team owns your project from measurement to the night test.</p>
-  </div>
-  <div class="why-list">
-    <div class="why-item"><span class="tick">&#10003;</span><div><h3>In-house manufacturing</h3><p>Your board is built in our own workshop, so quality and schedule stay in our hands.</p></div></div>
-    <div class="why-item"><span class="tick">&#10003;</span><div><h3>Licensed electricians for LED</h3><p>Every LED connection is wired and tested by licensed electricians before handover.</p></div></div>
-    <div class="why-item"><span class="tick">&#10003;</span><div><h3>Govt / COR compliance help</h3><p>We guide you through permissions so your board stays legal and worry-free.</p></div></div>
-  </div>
-</div>
-</section>
+            <figure class="elev-fig">
+              <figcaption class="fig-cap mono"><span>CL-02 / Built-up letters</span><span>24" cap</span></figcaption>
+              <svg class="elev" viewBox="0 0 440 176" role="img" aria-label="Elevation drawing of built-up 3D LED channel letters, twenty-four inch cap height with ninety millimetre return">
+                <defs><filter id="glowB" x="-25%" y="-60%" width="150%" height="220%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+                <g class="ret" transform="translate(8,8)"><path d="M202 52 L130 52 L130 126 L202 126 L202 92 L172 92"/><path d="M312 52 L240 52 L240 89 L312 89 L312 126 L240 126"/></g>
+                <g class="halo" filter="url(#glowB)"><g class="letter" aria-hidden="true"><path d="M202 52 L130 52 L130 126 L202 126 L202 92 L172 92"/><path d="M312 52 L240 52 L240 89 L312 89 L312 126 L240 126"/></g></g>
+                <g class="letter"><path d="M202 52 L130 52 L130 126 L202 126 L202 92 L172 92"/><path d="M312 52 L240 52 L240 89 L312 89 L312 126 L240 126"/></g>
+                <g class="dim"><line x1="130" y1="152" x2="312" y2="152"/><line x1="130" y1="145" x2="130" y2="159"/><line x1="312" y1="145" x2="312" y2="159"/></g>
+                <text class="dim-txt" x="221" y="170" text-anchor="middle">5'-6"</text>
+                <g class="dim"><line x1="352" y1="52" x2="352" y2="126"/><line x1="345" y1="52" x2="359" y2="52"/><line x1="345" y1="126" x2="359" y2="126"/></g>
+                <text class="dim-txt" transform="rotate(-90 370 89)" x="370" y="89" text-anchor="middle">24"</text>
+              </svg>
+            </figure>
 
-<section id="areas" style="padding-top:0">
-<div class="wrap">
-  <span class="sec-eyebrow">Coverage</span>
-  <h2>We install across <span class="serif g">Hyderabad</span></h2>
-  <div class="areas">
-    <span class="area">Abids</span><span class="area">Secunderabad</span><span class="area">Madhapur</span><span class="area">Kukatpally</span><span class="area">Gachibowli</span><span class="area">Ameerpet</span><span class="area">Banjara Hills</span><span class="area">Jubilee Hills</span><span class="area">LB Nagar</span><span class="area">Uppal</span><span class="area">Dilsukhnagar</span><span class="area">Begumpet</span>
-  </div>
-</div>
-</section>
+            <figure class="elev-fig">
+              <figcaption class="fig-cap mono"><span>PS-03 / Projecting sign</span><span>2'-6" × 1'-6"</span></figcaption>
+              <svg class="elev" viewBox="0 0 440 176" role="img" aria-label="Elevation drawing of a double sided projecting sign bracketed off a shop wall">
+                <defs><filter id="glowC" x="-25%" y="-60%" width="150%" height="220%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+                <line class="wall" x1="356" y1="16" x2="356" y2="150"/>
+                <g class="hatch"><line x1="356" y1="22" x2="370" y2="34"/><line x1="356" y1="42" x2="370" y2="54"/><line x1="356" y1="62" x2="370" y2="74"/><line x1="356" y1="82" x2="370" y2="94"/><line x1="356" y1="102" x2="370" y2="114"/><line x1="356" y1="122" x2="370" y2="134"/><line x1="356" y1="142" x2="370" y2="154"/></g>
+                <line class="frame" x1="330" y1="60" x2="356" y2="60"/>
+                <line class="frame" x1="330" y1="122" x2="356" y2="122"/>
+                <g class="halo" filter="url(#glowC)"><rect x="162" y="48" width="168" height="86" fill="#FFD79B"/></g>
+                <rect class="frame" x="158" y="44" width="172" height="94"/>
+                <rect class="lit" x="168" y="54" width="152" height="74"/>
+                <g class="led"><line x1="168" y1="72" x2="320" y2="72"/><line x1="168" y1="93" x2="320" y2="93"/><line x1="168" y1="112" x2="320" y2="112"/></g>
+                <g class="dim"><line x1="158" y1="158" x2="330" y2="158"/><line x1="158" y1="151" x2="158" y2="165"/><line x1="330" y1="151" x2="330" y2="165"/></g>
+                <text class="dim-txt" x="244" y="174" text-anchor="middle">2'-6"</text>
+                <g class="dim"><line x1="142" y1="44" x2="142" y2="138"/><line x1="135" y1="44" x2="149" y2="44"/><line x1="135" y1="138" x2="149" y2="138"/></g>
+                <text class="dim-txt" transform="rotate(-90 126 91)" x="126" y="91" text-anchor="middle">1'-6"</text>
+              </svg>
+            </figure>
 
-<section id="voices" style="padding-top:0">
-<div class="wrap">
-  <span class="sec-eyebrow">Voices</span>
-  <h2>What our clients say</h2>
-  <div class="voices-grid">
-    <div class="voice"><div class="q">&ldquo;</div><p>New glow sign for my salon — finished in 3 days, exactly as the design.</p><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><cite>Manha &mdash; Malakpet</cite></div>
-    <div class="voice"><div class="q">&ldquo;</div><p>ACP cladding was fitted overnight; we opened the next morning without any mess.</p><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><cite>Srinivas &mdash; LB Nagar</cite></div>
-    <div class="voice"><div class="q">&ldquo;</div><p>They tested every LED in front of us before handover, and the warranty card came with it.</p><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><cite>Fathima &mdash; Banjara Hills</cite></div>
-  </div>
-</div>
-</section>
+            <p class="sheet-cap mono">Toggle NIGHT — every board on this page lights the way ours do.</p>
+          </div>
+        </div>
+      </div>
 
-<section id="contact" style="padding-top:0">
-<div class="wrap">
-  <div class="cta-box">
-    <span class="sec-eyebrow" style="justify-content:center">Let's build your shopfront</span>
-    <h2 style="margin:0 auto">Your brand deserves <span class="serif g">to be seen.</span></h2>
-    <div class="btns">
-      <a class="btn btn-grad" href="https://wa.me/917799507023?text=Hi%20Grafick%2C%20I%20need%20a%20quote%20for%20signage" target="_blank" rel="noopener">Get free quote on WhatsApp</a>
-      <a class="btn btn-ghost" href="tel:+917799507023">Call +91 77995 07023</a>
+      <ul class="trust" data-od-id="trust-strip">
+        <li>In-house workshop</li>
+        <li>LED tested at night</li>
+        <li>COR permission help</li>
+        <li>1-year workmanship warranty</li>
+      </ul>
     </div>
-  </div>
-  <div class="contact-grid">
-    <div class="contact-card"><h3>Phone &amp; WhatsApp</h3><a href="tel:+917799507023">+91 77995 07023</a><a href="tel:+918374804403">+91 83748 04403 (Sarfaraz)</a><p>Mon&ndash;Sat, 10:00 AM &ndash; 8:00 PM</p></div>
-    <div class="contact-card"><h3>Studio</h3><p style="font-weight:600;color:var(--ink);font-size:15px">Grafick — Premium Signage &amp; Branding Studio</p><p>Hanuman Tekdi, Abids,<br>Hyderabad 500001, Telangana</p></div>
-    <div class="contact-card"><h3>Online</h3><a href="mailto:info@graficksigns.in">info@graficksigns.in</a><a href="https://grafick.space/demos/">Free demo websites &rarr;</a><a href="https://www.google.com/maps/search/?api=1&query=Grafick+Signs+Hanuman+Tekdi+Abids+Hyderabad" target="_blank" rel="noopener">Find us on Google Maps &rarr;</a></div>
-  </div>
-</div>
-</section>
+  </section>
+
+  <!-- ============ 02 SIGN YARD ============ -->
+  <section class="sec" id="sign-yard" data-od-id="sign-yard">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">02</span>
+        <div class="h-txt">
+          <p class="eyebrow">The sign yard</p>
+          <h2>Six boards we build, priced by the square foot</h2>
+        </div>
+        <p class="sec-lede">Every board below is fabricated at Hanuman Tekdi. What you see is the drawing we work from — material, illumination and lead time stated up front, no showroom games.</p>
+      </div>
+
+      <div class="yard">
+
+        <article class="entry" id="board-acrylic" data-od-id="board-backlit-acrylic">
+          <div class="entry-board">
+            <div class="tex-cap"><span>GN-01</span><span>Section A–A</span></div>
+            <svg class="tex" viewBox="0 0 260 132" aria-hidden="true" focusable="false">
+              <g class="dm"><line x1="24" y1="30" x2="236" y2="30"/><line x1="24" y1="24" x2="24" y2="36"/><line x1="236" y1="24" x2="236" y2="36"/></g>
+              <text class="tt" x="130" y="20" text-anchor="middle">12'-0"</text>
+              <rect class="fr" x="24" y="44" width="212" height="62"/>
+              <rect class="fc" x="32" y="52" width="196" height="46"/>
+              <g class="ln"><rect x="46" y="88" width="26" height="2"/><rect x="112" y="88" width="26" height="2"/><rect x="178" y="88" width="26" height="2"/></g>
+              <g class="dm"><line x1="14" y1="44" x2="14" y2="106"/><line x1="8" y1="44" x2="20" y2="44"/><line x1="8" y1="106" x2="20" y2="106"/></g>
+              <text class="tt" transform="rotate(-90 6 75)" x="6" y="75" text-anchor="middle">3'-0"</text>
+            </svg>
+          </div>
+          <div class="entry-body">
+            <div class="entry-kicker"><span>Type 01 / Backlit</span><span>Lead 5–7 days</span></div>
+            <h3>Backlit Acrylic Glow Board</h3>
+            <p>The workhorse board. 3mm acrylic face over an aluminium frame, even LED spread so there are no dark patches at the edges.</p>
+            <dl class="spec">
+              <div class="spec-row"><dt>Material</dt><dd>3mm acrylic + MS/aluminium frame</dd></div>
+              <div class="spec-row"><dt>Illumination</dt><dd>12V LED modules, warm white or 6500K</dd></div>
+              <div class="spec-row"><dt>Typical size</dt><dd>8–24 ft wide</dd></div>
+              <div class="spec-row"><dt>Lead time</dt><dd>5–7 days</dd></div>
+            </dl>
+            <p class="rate"><b>FROM ₹450 / SQ FT</b> <span class="qual">Indicative — confirmed after free survey</span></p>
+          </div>
+        </article>
+
+        <article class="entry" id="board-acp" data-od-id="board-acp-facade">
+          <div class="entry-board">
+            <div class="tex-cap"><span>AF-02</span><span>Frontage</span></div>
+            <svg class="tex" viewBox="0 0 260 132" aria-hidden="true" focusable="false">
+              <g class="dm"><line x1="20" y1="26" x2="240" y2="26"/><line x1="20" y1="20" x2="20" y2="32"/><line x1="240" y1="20" x2="240" y2="32"/></g>
+              <text class="tt" x="130" y="16" text-anchor="middle">FULL FRONTAGE</text>
+              <rect class="fr" x="20" y="38" width="220" height="76"/>
+              <g class="ln"><line x1="20" y1="76" x2="240" y2="76"/><line x1="93" y1="38" x2="93" y2="114"/><line x1="166" y1="38" x2="166" y2="114"/></g>
+              <rect class="fc" x="36" y="50" width="30" height="18"/>
+              <rect class="fc" x="74" y="50" width="30" height="18"/>
+              <rect class="fc" x="112" y="50" width="30" height="18"/>
+            </svg>
+          </div>
+          <div class="entry-body">
+            <div class="entry-kicker"><span>Type 02 / Facade</span><span>Lead 7–10 days</span></div>
+            <h3>ACP Facade + Lettering</h3>
+            <p>Cladding first, letters second. The panel hides the old frontage and gives the letters a flat, modern ground to sit on.</p>
+            <dl class="spec">
+              <div class="spec-row"><dt>Material</dt><dd>3–4mm ACP on MS skeleton</dd></div>
+              <div class="spec-row"><dt>Illumination</dt><dd>Optional backlit letters</dd></div>
+              <div class="spec-row"><dt>Typical size</dt><dd>Full frontage</dd></div>
+              <div class="spec-row"><dt>Lead time</dt><dd>7–10 days</dd></div>
+            </dl>
+            <p class="rate"><b>FROM ₹260 / SQ FT</b> <span class="qual">Indicative — confirmed after free survey</span></p>
+          </div>
+        </article>
+
+        <article class="entry" id="board-letters" data-od-id="board-3d-letters">
+          <div class="entry-board">
+            <div class="tex-cap"><span>CL-03</span><span>Return detail</span></div>
+            <svg class="tex" viewBox="0 0 260 132" aria-hidden="true" focusable="false">
+              <g transform="translate(6,6)"><g class="fr" style="stroke:var(--rule)"><path d="M96 34 L56 34 L56 96 L96 96 L96 74 L78 74" fill="none"/><path d="M176 34 L136 34 L136 74 L176 74 L176 96 L136 96" fill="none"/></g></g>
+              <g class="fr"><path d="M96 34 L56 34 L56 96 L96 96 L96 74 L78 74"/><path d="M176 34 L136 34 L136 74 L176 74 L176 96 L136 96"/></g>
+              <g class="dm"><line x1="56" y1="112" x2="176" y2="112"/><line x1="56" y1="106" x2="56" y2="118"/><line x1="176" y1="106" x2="176" y2="118"/></g>
+              <text class="tt" x="116" y="126" text-anchor="middle">90MM RETURN</text>
+            </svg>
+          </div>
+          <div class="entry-body">
+            <div class="entry-kicker"><span>Type 03 / 3D letters</span><span>Lead 7–12 days</span></div>
+            <h3>Built-up 3D LED Channel Letters</h3>
+            <p>Individual acrylic letters, each with its own return depth and LED inside. Reads from across the road.</p>
+            <dl class="spec">
+              <div class="spec-row"><dt>Material</dt><dd>3mm acrylic + 90mm return</dd></div>
+              <div class="spec-row"><dt>Illumination</dt><dd>Per-letter modules</dd></div>
+              <div class="spec-row"><dt>Typical size</dt><dd>18–48 in tall letters</dd></div>
+              <div class="spec-row"><dt>Lead time</dt><dd>7–12 days</dd></div>
+            </dl>
+            <p class="rate"><b>FROM ₹1,100 / SQ FT</b> <span class="qual">Indicative — confirmed after free survey</span></p>
+          </div>
+        </article>
+
+        <article class="entry" id="board-neon" data-od-id="board-neon-flex">
+          <div class="entry-board">
+            <div class="tex-cap"><span>NF-04</span><span>Bend radius</span></div>
+            <svg class="tex" viewBox="0 0 260 132" aria-hidden="true" focusable="false">
+              <path class="fr" style="stroke:var(--muted)" d="M40 96 C40 52 78 34 118 34 C158 34 168 62 196 62 C214 62 220 46 220 40"/>
+              <path class="nfl" d="M40 96 C40 52 78 34 118 34 C158 34 168 62 196 62 C214 62 220 46 220 40"/>
+              <g class="dm"><line x1="40" y1="112" x2="220" y2="112"/><line x1="40" y1="106" x2="40" y2="118"/><line x1="220" y1="106" x2="220" y2="118"/></g>
+              <text class="tt" x="130" y="126" text-anchor="middle">6'-0" RUN</text>
+            </svg>
+          </div>
+          <div class="entry-body">
+            <div class="entry-kicker"><span>Type 04 / Neon flex</span><span>Lead 4–6 days</span></div>
+            <h3>Neon Flex Sign</h3>
+            <p>Bendable silicone neon for cafés and interiors. No glass, no gas, nothing to shatter.</p>
+            <dl class="spec">
+              <div class="spec-row"><dt>Material</dt><dd>Silicone neon flex</dd></div>
+              <div class="spec-row"><dt>Illumination</dt><dd>12V, any single colour</dd></div>
+              <div class="spec-row"><dt>Typical size</dt><dd>4–10 ft</dd></div>
+              <div class="spec-row"><dt>Lead time</dt><dd>4–6 days</dd></div>
+            </dl>
+            <p class="rate"><b>FROM ₹1,300 / SQ FT</b> <span class="qual">Indicative — confirmed after free survey</span></p>
+          </div>
+        </article>
+
+        <article class="entry" id="board-print" data-od-id="board-sunboard-flex">
+          <div class="entry-board">
+            <div class="tex-cap"><span>SB-05</span><span>Face layout</span></div>
+            <svg class="tex" viewBox="0 0 260 132" aria-hidden="true" focusable="false">
+              <rect class="fr" x="30" y="34" width="200" height="70"/>
+              <g class="ln"><line x1="46" y1="54" x2="150" y2="54"/><line x1="46" y1="66" x2="180" y2="66"/><line x1="46" y1="78" x2="120" y2="78"/></g>
+              <g class="ln"><circle cx="36" cy="40" r="1.6"/><circle cx="224" cy="40" r="1.6"/><circle cx="36" cy="98" r="1.6"/><circle cx="224" cy="98" r="1.6"/></g>
+              <g class="dm"><line x1="30" y1="20" x2="230" y2="20"/><line x1="30" y1="14" x2="30" y2="26"/><line x1="230" y1="14" x2="230" y2="26"/></g>
+              <text class="tt" x="130" y="12" text-anchor="middle">ANY SIZE</text>
+            </svg>
+          </div>
+          <div class="entry-body">
+            <div class="entry-kicker"><span>Type 05 / Print</span><span>Lead 2–3 days</span></div>
+            <h3>Sunboard &amp; Flex Print</h3>
+            <p>Fast, flat and replaceable. Offers, menus, launches — swapped in an afternoon.</p>
+            <dl class="spec">
+              <div class="spec-row"><dt>Material</dt><dd>3–5mm sunboard / 440gsm flex</dd></div>
+              <div class="spec-row"><dt>Illumination</dt><dd>None (front-lit)</dd></div>
+              <div class="spec-row"><dt>Typical size</dt><dd>Any</dd></div>
+              <div class="spec-row"><dt>Lead time</dt><dd>2–3 days</dd></div>
+            </dl>
+            <p class="rate"><b>FROM ₹45 / SQ FT</b> <span class="qual">Indicative — confirmed after free survey</span></p>
+          </div>
+        </article>
+
+        <article class="entry" id="board-vinyl" data-od-id="board-vinyl-graphics">
+          <div class="entry-board">
+            <div class="tex-cap"><span>VG-06</span><span>Glass pane</span></div>
+            <svg class="tex" viewBox="0 0 260 132" aria-hidden="true" focusable="false">
+              <rect class="fr" x="70" y="22" width="120" height="94"/>
+              <rect class="fc" x="78" y="30" width="104" height="26"/>
+              <g class="ln"><line x1="78" y1="70" x2="182" y2="70" stroke-dasharray="4 4"/><line x1="130" y1="22" x2="130" y2="116" stroke-dasharray="4 4"/></g>
+              <g class="ln"><line x1="164" y1="82" x2="176" y2="82"/></g>
+              <g class="dm"><line x1="70" y1="126" x2="190" y2="126"/><line x1="70" y1="120" x2="70" y2="132"/><line x1="190" y1="120" x2="190" y2="132"/></g>
+              <text class="tt" x="130" y="16" text-anchor="middle">PER PANE</text>
+            </svg>
+          </div>
+          <div class="entry-body">
+            <div class="entry-kicker"><span>Type 06 / Vinyl</span><span>Lead 2–3 days</span></div>
+            <h3>Vinyl &amp; Window Graphics</h3>
+            <p>Frosted film, one-way vision and cut vinyl for glass doors and shutters.</p>
+            <dl class="spec">
+              <div class="spec-row"><dt>Material</dt><dd>Cast vinyl / frosted film</dd></div>
+              <div class="spec-row"><dt>Illumination</dt><dd>None</dd></div>
+              <div class="spec-row"><dt>Typical size</dt><dd>Per pane</dd></div>
+              <div class="spec-row"><dt>Lead time</dt><dd>2–3 days</dd></div>
+            </dl>
+            <p class="rate"><b>FROM ₹90 / SQ FT</b> <span class="qual">Indicative — confirmed after free survey</span></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 ESTIMATOR ============ -->
+  <section class="sec" id="estimate" data-od-id="estimator">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">03</span>
+        <div class="h-txt">
+          <p class="eyebrow">Build your board</p>
+          <h2>Price it before you call</h2>
+        </div>
+        <p class="sec-lede">Set the type and the size. The range below is rate × area from our own rate card — the same numbers we quote from after a survey.</p>
+      </div>
+
+      <div class="est">
+        <div class="est-controls">
+          <div class="field">
+            <label class="field-lab" for="btype">Board type <b id="typeName">Acrylic</b></label>
+            <div class="selwrap">
+              <select id="btype" data-od-id="est-type">
+                <option value="acrylic">Backlit acrylic board</option>
+                <option value="acp">ACP facade + lettering</option>
+                <option value="letters">Built-up 3D LED letters</option>
+                <option value="neon">Neon flex sign</option>
+                <option value="sunboard">Sunboard / flex print</option>
+                <option value="vinyl">Vinyl / window graphics</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field-lab" for="wRange">Width <b id="wOut">12'-0"</b></label>
+            <input id="wRange" data-od-id="est-width" type="range" min="2" max="30" step="0.5" value="12" aria-describedby="wScale">
+            <div class="scale" id="wScale"><span>2 ft</span><span>30 ft</span></div>
+          </div>
+
+          <div class="field">
+            <label class="field-lab" for="hRange">Height <b id="hOut">3'-0"</b></label>
+            <input id="hRange" data-od-id="est-height" type="range" min="1" max="8" step="0.5" value="3" aria-describedby="hScale">
+            <div class="scale" id="hScale"><span>1 ft</span><span>8 ft</span></div>
+          </div>
+
+          <div class="field">
+            <div class="field-lab">Specification</div>
+            <p style="font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:8px">Rates are for a single face, frame included, installation inside Hyderabad city limits. Double-sided, extra returns and scaffold work are quoted separately after the survey.</p>
+          </div>
+        </div>
+
+        <div class="est-result" data-od-id="est-result">
+          <div class="res-lab mono"><span>Indicative range</span><span id="areaOut">36.0 sq ft</span></div>
+          <div class="range-box"><output class="range" id="rangeOut" aria-live="polite">₹16,200 – ₹25,200</output></div>
+          <div class="res-meta">
+            <span>Lead time <b id="leadOut">5–7 days</b></span>
+            <span>Size <b id="sizeOut">12'-0" × 3'-0"</b></span>
+          </div>
+          <p class="minnote" id="minNote" hidden>Minimum job charge ₹6,000</p>
+          <ul class="notes">
+            <li>Site height and ladder or scaffold access can change the installation rate.</li>
+            <li>Wiring distance and an available power point affect the LED and driver cost.</li>
+            <li>Mounting surface decides the fixing method — MS frame, ACP wall or raw concrete.</li>
+          </ul>
+          <div class="est-actions">
+            <a class="btn btn-cta" id="waSpec" data-od-id="est-whatsapp" href="https://wa.me/917799507023?text=Hi%20Grafick%2C%20I%20used%20the%20board%20estimator.">Send this spec on WhatsApp</a>
+            <button class="linkish mono" id="resetBtn" type="button">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 PROCESS ============ -->
+  <section class="sec" id="process" data-od-id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">04</span>
+        <div class="h-txt">
+          <p class="eyebrow">How a board gets built</p>
+          <h2>Four stages, one workshop, nothing cut before approval</h2>
+        </div>
+        <p class="sec-lede">The timings below are working days from the day we survey your frontage.</p>
+      </div>
+
+      <ol class="tl">
+        <li>
+          <span class="tl-n"><b>01</b> Same day</span>
+          <div><h3>Survey</h3><p>We measure the frontage, photograph the elevation, check the power point and the mounting surface. Free.</p></div>
+        </li>
+        <li>
+          <span class="tl-n"><b>02</b> +2 days</span>
+          <div><h3>Design proof</h3><p>A to-scale elevation of your frontage with the board on it, 2 revision rounds, nothing cut until you approve.</p></div>
+        </li>
+        <li>
+          <span class="tl-n"><b>03</b> +5 to 8 days</span>
+          <div><h3>Fabrication</h3><p>Cutting, bending, wiring and the LED test happen in our Abids workshop, not at a subcontractor's.</p></div>
+        </li>
+        <li>
+          <span class="tl-n"><b>04</b> +1 night</span>
+          <div><h3>Install and night test</h3><p>Our team fixes the board, runs the conduit, and switches every LED on in front of you before we leave.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 05 WHY ============ -->
+  <section class="sec" id="why" data-od-id="why-us">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">05</span>
+        <div class="h-txt">
+          <p class="eyebrow">Why shops pick us</p>
+          <h2>What you get in writing</h2>
+        </div>
+      </div>
+
+      <ul class="why">
+        <li>
+          <span class="num">01</span>
+          <div><h3>Your board is made in our own workshop</h3><p>Cutting, bending, wiring and the night test happen at Hanuman Tekdi. Nothing on your frontage is subcontracted to a third-party fabricator.</p></div>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div><h3>Licensed electrician on every LED connection</h3><p>Every driver and module joint is made and signed off by a licensed electrician — not a helper with a crimping tool.</p></div>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div><h3>We guide you through COR and GHMC permission paperwork</h3><p>We build the board to compliant size and specification, and tell you exactly which forms and fees apply to your frontage.</p></div>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <div><h3>Warranty card handed over with every board</h3><p>One year on workmanship, in writing, with the LED driver's own warranty noted on the same card.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 06 DEMOS ============ -->
+  <section class="sec" id="demos" data-od-id="demos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">06</span>
+        <div class="h-txt">
+          <p class="eyebrow">Free demo websites</p>
+          <h2>Fifteen shop websites, already live</h2>
+        </div>
+        <p class="sec-lede">We also build websites for Hyderabad shops. Fifteen of them are live right now — free to preview, no card, no catch.</p>
+      </div>
+
+      <div class="demos">
+        <a class="demo" href="https://grafick.space/demos/" target="_blank" rel="noopener" data-od-id="demo-kristy">
+          <img class="demo-img" src="assets/demo-kristy.jpg" width="300" height="400" loading="lazy" alt="Kristy Salon demo website preview">
+          <span class="demo-cap">Kristy Salon</span>
+        </a>
+        <a class="demo" href="https://grafick.space/demos/" target="_blank" rel="noopener" data-od-id="demo-isha">
+          <img class="demo-img" src="assets/demo-isha.jpg" width="300" height="400" loading="lazy" alt="Isha Dental demo website preview">
+          <span class="demo-cap">Isha Dental</span>
+        </a>
+        <a class="demo" href="https://grafick.space/demos/" target="_blank" rel="noopener" data-od-id="demo-fashion">
+          <img class="demo-img" src="assets/demo-fashion-passion.jpg" width="300" height="400" loading="lazy" alt="Fashion Passion demo website preview">
+          <span class="demo-cap">Fashion Passion</span>
+        </a>
+      </div>
+
+      <div class="demo-cta">
+        <a class="btn btn-ghost" href="https://grafick.space/demos/" target="_blank" rel="noopener" data-od-id="demos-all">Browse all demos</a>
+        <span class="mono" style="color:var(--muted)">Opens in a new tab</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 AREAS ============ -->
+  <section class="sec" id="areas" data-od-id="areas">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">07</span>
+        <div class="h-txt">
+          <p class="eyebrow">Where we install</p>
+          <h2>Across the city, one workshop</h2>
+        </div>
+      </div>
+
+      <p class="areas mono">Abids <span>·</span> Secunderabad <span>·</span> Madhapur <span>·</span> Kukatpally <span>·</span> Gachibowli <span>·</span> Ameerpet <span>·</span> Banjara Hills <span>·</span> Jubilee Hills <span>·</span> LB Nagar <span>·</span> Uppal <span>·</span> Dilsukhnagar <span>·</span> Begumpet <span>·</span> Mehdipatnam <span>·</span> Charminar <span>·</span> KPHB <span>·</span> Miyapur</p>
+      <p class="areas-note">Outside these areas? Call — we travel for full-frontage jobs.</p>
+
+      <div class="quotes">
+        <figure class="quote">
+          <p class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★</p>
+          <blockquote>“New glow sign for my salon — finished in three days, exactly as the design.”</blockquote>
+          <figcaption>Manha, Malakpet</figcaption>
+        </figure>
+        <figure class="quote">
+          <p class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★</p>
+          <blockquote>“ACP cladding was fitted overnight. We opened the next morning with no mess.”</blockquote>
+          <figcaption>Srinivas, LB Nagar</figcaption>
+        </figure>
+        <figure class="quote">
+          <p class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★</p>
+          <blockquote>“They tested every LED in front of us before handover, and gave the warranty card.”</blockquote>
+          <figcaption>Fathima, Banjara Hills</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="sec" id="faq" data-od-id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">FAQ</span>
+        <div class="h-txt">
+          <p class="eyebrow">Questions we get on the phone</p>
+          <h2>Straight answers, no sales script</h2>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details data-od-id="faq-cost">
+          <summary><span class="qn">01</span><span class="qt">How much does a glow sign board cost in Hyderabad?</span><span class="mk" aria-hidden="true"></span></summary>
+          <div class="ans"><p>A typical 12×3 ft backlit acrylic board runs at ₹450–₹700 per sq ft, so roughly ₹16,000–₹25,000 including frame and installation. Size, LED grade and site access decide the rest — the estimator above gives you a live range.</p></div>
+        </details>
+        <details data-od-id="faq-permission">
+          <summary><span class="qn">02</span><span class="qt">Do you handle COR / GHMC permission?</span><span class="mk" aria-hidden="true"></span></summary>
+          <div class="ans"><p>We prepare the board to compliant size and specification and guide you through the paperwork. Approval fees are paid to the authority.</p></div>
+        </details>
+        <details data-od-id="faq-timeline">
+          <summary><span class="qn">03</span><span class="qt">How long does it take?</span><span class="mk" aria-hidden="true"></span></summary>
+          <div class="ans"><p>5–8 working days after design approval for most boards. ACP facades and long frontages take longer. Installation is usually one night.</p></div>
+        </details>
+        <details data-od-id="faq-repair">
+          <summary><span class="qn">04</span><span class="qt">Can you repair or refit an existing board?</span><span class="mk" aria-hidden="true"></span></summary>
+          <div class="ans"><p>Yes — LED module replacement, driver change, acrylic re-facing and frame repair. We survey first and tell you honestly if replacement works out cheaper.</p></div>
+        </details>
+        <details data-od-id="faq-outside">
+          <summary><span class="qn">05</span><span class="qt">Do you work outside Hyderabad?</span><span class="mk" aria-hidden="true"></span></summary>
+          <div class="ans"><p>Yes, for full-frontage and multi-outlet jobs. Call to check travel and installation.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING ============ -->
+  <section class="close" id="contact" data-od-id="closing-cta">
+    <div class="wrap close-in">
+      <h2>Send the frontage photo. We'll send back a size and a price.</h2>
+      <div class="close-actions">
+        <a class="btn btn-cta" data-od-id="closing-whatsapp" href="https://wa.me/917799507023?text=Hi%20Grafick%2C%20here%20is%20my%20frontage%20photo%20%E2%80%94%20please%20send%20me%20a%20size%20and%20a%20price.">WhatsApp +91 77995 07023</a>
+        <a class="close-tel" href="tel:+917799507023">+91 77995 07023</a>
+      </div>
+      <p class="close-note mono">Mon–Sat 10:00–20:00 · Hanuman Tekdi, Abids, Hyderabad 500001</p>
+    </div>
+  </section>
+
 </main>
 
-<footer>
-<div class="wrap">
-  <div class="foot">
-    <div class="col" style="max-width:300px">
-      <a class="logo" href="/" style="margin-bottom:14px">GRAFICK<small>SIGNS &middot; WEBSITES</small></a>
-      <p style="color:var(--muted);font-size:14px">Premium signage &amp; branding studio in Hyderabad. Design, manufacture, install — all under one roof.</p>
+<footer class="ftr" data-od-id="site-footer">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <span class="brand-name">GRAFICK</span>
+        <p>Signage and branding studio. Design, fabrication and installation under one roof since 2014.</p>
+        <address>Hanuman Tekdi, Abids<br>Hyderabad 500001, Telangana<br>Workshop at the same address</address>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#board-acrylic">Backlit acrylic</a></li>
+          <li><a href="#board-acp">ACP facade</a></li>
+          <li><a href="#board-letters">3D LED letters</a></li>
+          <li><a href="#board-neon">Neon flex</a></li>
+          <li><a href="#board-print">Sunboard &amp; flex</a></li>
+          <li><a href="#board-vinyl">Vinyl graphics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#sign-yard">Sign yard</a></li>
+          <li><a href="#estimate">Estimate</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#demos">Demos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a class="tel" href="tel:+917799507023">+91 77995 07023</a></li>
+          <li><a class="tel" href="tel:+918374804403">+91 83748 04403</a></li>
+          <li><a href="mailto:info@graficksigns.in">info@graficksigns.in</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Grafick+Signs+Hanuman+Tekdi+Abids+Hyderabad" target="_blank" rel="noopener">Google Maps</a></li>
+          <li><span>Mon–Sat, 10:00–20:00</span></li>
+        </ul>
+      </div>
     </div>
-    <div class="col"><h4>Services</h4><a href="#services">Glow Sign Boards</a><a href="#services">ACP Cladding</a><a href="#services">LED &amp; Neon Letters</a><a href="#services">3D Letter Boards</a></div>
-    <div class="col"><h4>Studio</h4><a href="#work">Our Work</a><a href="/demos/">Free Demos</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
-    <div class="col"><h4>Reach us</h4><a href="tel:+917799507023">+91 77995 07023</a><a href="https://wa.me/917799507023" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:info@graficksigns.in">info@graficksigns.in</a></div>
+    <div class="ftr-btm">
+      <span>© 2026 Grafick, Hyderabad</span>
+      <span>Hanuman Tekdi, Abids · 500001</span>
+    </div>
   </div>
-  <div class="foot-note"><span>&copy; 2026 Grafick, Hyderabad. All rights reserved.</span><span>Hanuman Tekdi, Abids &middot; 500001</span></div>
-</div>
 </footer>
 
-<a class="fab" href="https://wa.me/917799507023?text=Hi%20Grafick%2C%20I%20need%20a%20quote" target="_blank" rel="noopener" aria-label="WhatsApp us">
-<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-</a>
-
-<div class="callbar">
-  <a class="c" href="tel:+917799507023">Call Now</a>
-  <a class="w" href="https://wa.me/917799507023" target="_blank" rel="noopener">WhatsApp</a>
-</div>
+<nav class="mobar" aria-label="Quick contact">
+  <a class="c" href="tel:+917799507023">Call now</a>
+  <a class="w" href="https://wa.me/917799507023">WhatsApp</a>
+</nav>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Grafick Signs","description":"Premium signage and branding studio in Hyderabad — glow sign boards, ACP cladding, LED letters, 3D letter boards.","address":{"@type":"PostalAddress","streetAddress":"Hanuman Tekdi, Abids","addressLocality":"Hyderabad","postalCode":"500001","addressRegion":"Telangana","addressCountry":"IN"},"telephone":"+917799507023","email":"info@graficksigns.in","url":"https://grafick.space","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"500"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"}]}
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://grafick.space/#business",
+  "name": "Grafick — Signage & Branding Studio",
+  "description": "Signage and branding studio in Abids, Hyderabad. Design, fabrication and installation of glow sign boards, ACP facades, 3D LED channel letters, neon flex, sunboard and vinyl graphics.",
+  "url": "https://grafick.space/",
+  "telephone": "+917799507023",
+  "email": "info@graficksigns.in",
+  "priceRange": "₹₹",
+  "currenciesAccepted": "INR",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hanuman Tekdi, Abids",
+    "addressLocality": "Hyderabad",
+    "addressRegion": "Telangana",
+    "postalCode": "500001",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "10:00",
+    "closes": "20:00"
+  }],
+  "areaServed": [
+    {"@type":"City","name":"Hyderabad"},
+    {"@type":"Place","name":"Secunderabad"},
+    {"@type":"Place","name":"Madhapur"},
+    {"@type":"Place","name":"Kukatpally"},
+    {"@type":"Place","name":"Gachibowli"},
+    {"@type":"Place","name":"Banjara Hills"},
+    {"@type":"Place","name":"Jubilee Hills"},
+    {"@type":"Place","name":"LB Nagar"}
+  ],
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Backlit acrylic glow boards"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"ACP facade and lettering"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Built-up 3D LED channel letters"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Neon flex signs"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var root=document.documentElement,
+      K='grafick-theme',
+      btn=document.getElementById('themeBtn'),
+      lbl=document.getElementById('themeLabel');
+
+  function apply(t,save){
+    var night = t==='night';
+    if(night){root.setAttribute('data-theme','night')}else{root.removeAttribute('data-theme')}
+    if(btn){btn.setAttribute('aria-checked', night?'true':'false')}
+    if(lbl){lbl.textContent = night?'NIGHT':'DAY'}
+    if(save){try{localStorage.setItem(K,t)}catch(e){}}
+  }
+  apply(root.getAttribute('data-theme')==='night'?'night':'day',false);
+  if(btn){
+    btn.addEventListener('click',function(){
+      apply(root.getAttribute('data-theme')==='night'?'day':'night',true);
+    });
+  }
+
+  var mb=document.getElementById('menuBtn'), mp=document.getElementById('mobilePanel');
+  if(mb&&mp){
+    mb.addEventListener('click',function(){
+      var open = mb.getAttribute('aria-expanded')==='true';
+      mb.setAttribute('aria-expanded', open?'false':'true');
+      mb.setAttribute('aria-label', open?'Open menu':'Close menu');
+      mp.hidden = open;
+    });
+    mp.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        mb.setAttribute('aria-expanded','false');
+        mb.setAttribute('aria-label','Open menu');
+        mp.hidden=true;
+      }
+    });
+  }
+
+  /* RATES - edit here: f = low Rs/sq ft, t = high Rs/sq ft, lead = turnaround. Change the markup rate lines too. */
+  
+
+  var T={
+    acrylic:{n:'Acrylic',f:450,t:700,lead:'5–7 days'},
+    acp:{n:'ACP',f:260,t:380,lead:'7–10 days'},
+    letters:{n:'3D letters',f:1100,t:1600,lead:'7–12 days'},
+    neon:{n:'Neon flex',f:1300,t:2000,lead:'4–6 days'},
+    sunboard:{n:'Sunboard',f:45,t:70,lead:'2–3 days'},
+    vinyl:{n:'Vinyl',f:90,t:150,lead:'2–3 days'}
+  };
+  var sel=document.getElementById('btype'),
+      wR=document.getElementById('wRange'),
+      hR=document.getElementById('hRange'),
+      wOut=document.getElementById('wOut'),
+      hOut=document.getElementById('hOut'),
+      areaOut=document.getElementById('areaOut'),
+      rangeOut=document.getElementById('rangeOut'),
+      leadOut=document.getElementById('leadOut'),
+      sizeOut=document.getElementById('sizeOut'),
+      typeName=document.getElementById('typeName'),
+      minNote=document.getElementById('minNote'),
+      waSpec=document.getElementById('waSpec'),
+      resetBtn=document.getElementById('resetBtn');
+
+  function ft(v){
+    var f=Math.floor(v), i=Math.round((v-f)*12);
+    if(i===12){f+=1;i=0}
+    return f+"'"+(i?'-'+i+'"':'-0"');
+  }
+  function inr(n){
+    var s=String(n), r=s.length>3?s.slice(0,-3):'', l=s.slice(-3);
+    return r ? r.replace(/\B(?=(\d{2})+(?!\d))/g,',')+','+l : l;
+  }
+  function r100(v){return Math.round(v/100)*100}
+  function pct(el){
+    var min=+el.min, max=+el.max, v=+el.value;
+    el.style.setProperty('--p', ((v-min)/(max-min)*100)+'%');
+  }
+
+  function calc(){
+    var d=T[sel.value], w=+wR.value, h=+hR.value,
+        area=w*h,
+        lo=r100(d.f*area), hi=r100(d.t*area);
+
+    wOut.textContent=ft(w);
+    hOut.textContent=ft(h);
+    sizeOut.textContent=ft(w)+' × '+ft(h);
+    areaOut.textContent=area.toFixed(1)+' sq ft';
+    rangeOut.textContent='₹'+inr(lo)+' – ₹'+inr(hi);
+    leadOut.textContent=d.lead;
+    typeName.textContent=d.n;
+    minNote.hidden = !(lo<6000);
+    pct(wR); pct(hR);
+
+    var msg='Hi Grafick, I used the board estimator.'+
+      '\n\nBoard: '+sel.options[sel.selectedIndex].text.split(' — ')[0]+
+      '\nSize: '+ft(w)+' × '+ft(h)+
+      '\nArea: '+area.toFixed(1)+' sq ft'+
+      '\nIndicative range: ₹'+inr(lo)+' – ₹'+inr(hi)+
+      '\nLead time: '+d.lead+
+      '\n\nPlease confirm final quote.';
+    waSpec.href='https://wa.me/917799507023?text='+encodeURIComponent(msg);
+  }
+
+  if(sel&&wR&&hR){
+    [sel,wR,hR].forEach(function(el){ el.addEventListener('input',calc); el.addEventListener('change',calc); });
+    if(resetBtn){
+      resetBtn.addEventListener('click',function(){
+        sel.value='acrylic'; wR.value=12; hR.value=3; calc();
+      });
+    }
+    calc();
+  }
+})();
 </script>
 </body>
 </html>
