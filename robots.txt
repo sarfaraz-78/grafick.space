@@ -3,5 +3,53 @@ Allow: /
 Disallow: /api/
 Disallow: /_next/
 
-Host: https://grafick.space
+# AI crawlers and answer engines: full access to public pages.
+User-Agent: GPTBot
+Allow: /
+
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: ChatGPT-User
+Allow: /
+
+User-Agent: ClaudeBot
+Allow: /
+
+User-Agent: Claude-Web
+Allow: /
+
+User-Agent: anthropic-ai
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+User-Agent: Perplexity-User
+Allow: /
+
+User-Agent: Google-Extended
+Allow: /
+
+User-Agent: Applebot-Extended
+Allow: /
+
+User-Agent: CCBot
+Allow: /
+
+User-Agent: Bingbot
+Allow: /
+
+User-Agent: DuckDuckBot
+Allow: /
+
+User-Agent: cohere-ai
+Allow: /
+
+User-Agent: meta-externalagent
+Allow: /
+
 Sitemap: https://grafick.space/sitemap.xml
+
+# Machine-readable business facts for AI assistants
+# https://grafick.space/llms.txt

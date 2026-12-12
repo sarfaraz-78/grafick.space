@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://grafick.space/</loc></url>
-  <url><loc>https://grafick.space/demos/manha/</loc></url>
-  <url><loc>https://grafick.space/demos/isha/</loc></url>
-  <url><loc>https://grafick.space/demos/tooth-care/</loc></url>
-  <url><loc>https://grafick.space/demos/coffee-crisps/</loc></url>
-  <url><loc>https://grafick.space/demos/suneetha/</loc></url>
-  <url><loc>https://grafick.space/demos/dentomax/</loc></url>
-  <url><loc>https://grafick.space/demos/jbrews/</loc></url>
-  <url><loc>https://grafick.space/demos/manha-v1/</loc></url>
+  <url><loc>https://grafick.space/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://grafick.space/demos/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://grafick.space/demos/manha/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/isha/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/tooth-care/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/coffee-crisps/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/suneetha/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/dentomax/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/jbrews/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/manha-v1/</loc><lastmod>2026-12-12</lastmod><priority>0.4</priority></url>
+  <url><loc>https://grafick.space/demos/kristy/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/fashion-passion/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grafick.space/demos/ganesh-sportswear/</loc><lastmod>2026-12-12</lastmod><priority>0.4</priority></url>
+  <url><loc>https://grafick.space/demos/pvrgifts/</loc><lastmod>2026-12-12</lastmod><priority>0.4</priority></url>
+  <url><loc>https://grafick.space/demos/sravani-foods/</loc><lastmod>2026-12-12</lastmod><priority>0.4</priority></url>
+  <url><loc>https://grafick.space/demos/tawakal-pharmacy/</loc><lastmod>2026-12-12</lastmod><priority>0.4</priority></url>
+  <url><loc>https://grafick.space/demos/mahendra-mithaiwala/</loc><lastmod>2026-12-12</lastmod><priority>0.4</priority></url>
 </urlset>
