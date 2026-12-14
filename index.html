@@ -1128,7 +1128,10 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+      "@type": [
+        "LocalBusiness",
+        "HomeAndConstructionBusiness"
+      ],
       "@id": "https://grafick.space/#business",
       "name": "Grafick — Signage & Branding Studio",
       "alternateName": "Grafick Signs Hyderabad",
@@ -1157,36 +1160,99 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
         "postalCode": "500001",
         "addressCountry": "IN"
       },
-      "contactPoint": [{
-        "@type": "ContactPoint",
-        "telephone": "+918374804403",
-        "contactType": "sales",
-        "areaServed": "IN",
-        "availableLanguage": ["en", "te", "hi"]
-      }],
-      "openingHoursSpecification": [{
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "10:00",
-        "closes": "20:00"
-      }],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+918374804403",
+          "contactType": "sales",
+          "areaServed": "IN",
+          "availableLanguage": [
+            "en",
+            "te",
+            "hi"
+          ]
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "10:00",
+          "closes": "20:00"
+        }
+      ],
       "areaServed": [
-        {"@type":"City","name":"Hyderabad"},
-        {"@type":"City","name":"Secunderabad"},
-        {"@type":"Place","name":"Abids"},
-        {"@type":"Place","name":"Madhapur"},
-        {"@type":"Place","name":"Kukatpally"},
-        {"@type":"Place","name":"Gachibowli"},
-        {"@type":"Place","name":"Ameerpet"},
-        {"@type":"Place","name":"Banjara Hills"},
-        {"@type":"Place","name":"Jubilee Hills"},
-        {"@type":"Place","name":"LB Nagar"},
-        {"@type":"Place","name":"Uppal"},
-        {"@type":"Place","name":"Dilsukhnagar"},
-        {"@type":"Place","name":"Begumpet"},
-        {"@type":"Place","name":"Mehdipatnam"},
-        {"@type":"Place","name":"KPHB"},
-        {"@type":"Place","name":"Miyapur"}
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "City",
+          "name": "Secunderabad"
+        },
+        {
+          "@type": "Place",
+          "name": "Abids"
+        },
+        {
+          "@type": "Place",
+          "name": "Madhapur"
+        },
+        {
+          "@type": "Place",
+          "name": "Kukatpally"
+        },
+        {
+          "@type": "Place",
+          "name": "Gachibowli"
+        },
+        {
+          "@type": "Place",
+          "name": "Ameerpet"
+        },
+        {
+          "@type": "Place",
+          "name": "Banjara Hills"
+        },
+        {
+          "@type": "Place",
+          "name": "Jubilee Hills"
+        },
+        {
+          "@type": "Place",
+          "name": "LB Nagar"
+        },
+        {
+          "@type": "Place",
+          "name": "Uppal"
+        },
+        {
+          "@type": "Place",
+          "name": "Dilsukhnagar"
+        },
+        {
+          "@type": "Place",
+          "name": "Begumpet"
+        },
+        {
+          "@type": "Place",
+          "name": "Mehdipatnam"
+        },
+        {
+          "@type": "Place",
+          "name": "KPHB"
+        },
+        {
+          "@type": "Place",
+          "name": "Miyapur"
+        }
       ],
       "sameAs": [
         "https://www.google.com/maps/search/?api=1&query=Grafick+Signs+Hanuman+Tekdi+Abids+Hyderabad",
@@ -1195,42 +1261,284 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Signage fabrication and installation",
+        "numberOfItems": 7,
         "itemListElement": [
-          {"@type":"Offer","priceCurrency":"INR","availability":"https://schema.org/InStock",
-           "itemOffered":{"@type":"Service","name":"Backlit acrylic glow sign board",
-             "description":"3mm acrylic face over an aluminium frame with even 12V LED spread. Typical size 8–24 ft wide, 5–7 day lead time.",
-             "serviceType":"Glow sign board fabrication"},
-           "priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"INR","minPrice":"450","maxPrice":"700","unitText":"SQFT","unitCode":"FTK"}},
-          {"@type":"Offer","priceCurrency":"INR","availability":"https://schema.org/InStock",
-           "itemOffered":{"@type":"Service","name":"ACP facade and cladding with lettering",
-             "description":"3–4mm ACP panels on an MS skeleton with optional backlit letters. Full frontage, 7–10 day lead time.",
-             "serviceType":"ACP facade installation"},
-           "priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"INR","minPrice":"260","maxPrice":"380","unitText":"SQFT","unitCode":"FTK"}},
-          {"@type":"Offer","priceCurrency":"INR","availability":"https://schema.org/InStock",
-           "itemOffered":{"@type":"Service","name":"Built-up 3D LED channel letters",
-             "description":"Individual acrylic letters with 90mm return depth and internal LED modules. 18–48 inch letters, 7–12 day lead time.",
-             "serviceType":"3D letter fabrication"},
-           "priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"INR","minPrice":"1100","maxPrice":"1600","unitText":"SQFT","unitCode":"FTK"}},
-          {"@type":"Offer","priceCurrency":"INR","availability":"https://schema.org/InStock",
-           "itemOffered":{"@type":"Service","name":"Silicone neon flex sign",
-             "description":"Bendable 12V silicone neon flex in any single colour, for café and interior signage. 4–6 day lead time.",
-             "serviceType":"Neon flex fabrication"},
-           "priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"INR","minPrice":"1300","maxPrice":"2000","unitText":"SQFT","unitCode":"FTK"}},
-          {"@type":"Offer","priceCurrency":"INR","availability":"https://schema.org/InStock",
-           "itemOffered":{"@type":"Service","name":"Sunboard and flex printing",
-             "description":"3–5mm sunboard or 440gsm flex panels for offers, menus and launches. 2–3 day lead time.",
-             "serviceType":"Large format printing"},
-           "priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"INR","minPrice":"45","maxPrice":"70","unitText":"SQFT","unitCode":"FTK"}},
-          {"@type":"Offer","priceCurrency":"INR","availability":"https://schema.org/InStock",
-           "itemOffered":{"@type":"Service","name":"Vinyl and window graphics",
-             "description":"Frosted film, one-way vision and cut vinyl for glass doors and shutters. 2–3 day lead time.",
-             "serviceType":"Vinyl graphics installation"},
-           "priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"INR","minPrice":"90","maxPrice":"150","unitText":"SQFT","unitCode":"FTK"}},
-          {"@type":"Offer","priceCurrency":"INR","availability":"https://schema.org/InStock",
-           "itemOffered":{"@type":"Service","name":"Sign board repair and LED refit",
-             "description":"LED module replacement, driver change, acrylic re-facing and frame repair for existing boards."}}
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@id": "https://grafick.space/#service-acrylic"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@id": "https://grafick.space/#service-acp-facade"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@id": "https://grafick.space/#service-3d-led-letters"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@id": "https://grafick.space/#service-neon-flex"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@id": "https://grafick.space/#service-print"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@id": "https://grafick.space/#service-vinyl"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@id": "https://grafick.space/#service-repair"
+            }
+          }
         ]
       }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://grafick.space/#service-acrylic",
+      "name": "Backlit acrylic glow sign board",
+      "serviceType": "Glow sign board fabrication",
+      "description": "3mm acrylic face over an aluminium frame with even 12V LED spread. Typical size 8–24 ft wide, 5–7 day lead time.",
+      "provider": {
+        "@id": "https://grafick.space/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "City",
+          "name": "Secunderabad"
+        }
+      ],
+      "url": "https://grafick.space/",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "INR",
+          "minPrice": "450",
+          "maxPrice": "700",
+          "unitText": "SQFT",
+          "unitCode": "FTK"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://grafick.space/#service-acp-facade",
+      "name": "ACP facade and cladding with lettering",
+      "serviceType": "ACP facade installation",
+      "description": "3–4mm ACP panels on an MS skeleton with optional backlit letters. Full frontage, 7–10 day lead time.",
+      "provider": {
+        "@id": "https://grafick.space/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "City",
+          "name": "Secunderabad"
+        }
+      ],
+      "url": "https://grafick.space/",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "INR",
+          "minPrice": "260",
+          "maxPrice": "380",
+          "unitText": "SQFT",
+          "unitCode": "FTK"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://grafick.space/#service-3d-led-letters",
+      "name": "Built-up 3D LED channel letters",
+      "serviceType": "3D letter fabrication",
+      "description": "Individual acrylic letters with 90mm return depth and internal LED modules. 18–48 inch letters, 7–12 day lead time.",
+      "provider": {
+        "@id": "https://grafick.space/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "City",
+          "name": "Secunderabad"
+        }
+      ],
+      "url": "https://grafick.space/",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "INR",
+          "minPrice": "1100",
+          "maxPrice": "1600",
+          "unitText": "SQFT",
+          "unitCode": "FTK"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://grafick.space/#service-neon-flex",
+      "name": "Silicone neon flex sign",
+      "serviceType": "Neon flex fabrication",
+      "description": "Bendable 12V silicone neon flex in any single colour, for café and interior signage. 4–6 day lead time.",
+      "provider": {
+        "@id": "https://grafick.space/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "City",
+          "name": "Secunderabad"
+        }
+      ],
+      "url": "https://grafick.space/",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "INR",
+          "minPrice": "1300",
+          "maxPrice": "2000",
+          "unitText": "SQFT",
+          "unitCode": "FTK"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://grafick.space/#service-print",
+      "name": "Sunboard and flex printing",
+      "serviceType": "Large format printing",
+      "description": "3–5mm sunboard or 440gsm flex panels for offers, menus and launches. 2–3 day lead time.",
+      "provider": {
+        "@id": "https://grafick.space/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "City",
+          "name": "Secunderabad"
+        }
+      ],
+      "url": "https://grafick.space/",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "INR",
+          "minPrice": "45",
+          "maxPrice": "70",
+          "unitText": "SQFT",
+          "unitCode": "FTK"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://grafick.space/#service-vinyl",
+      "name": "Vinyl and window graphics",
+      "serviceType": "Vinyl graphics installation",
+      "description": "Frosted film, one-way vision and cut vinyl for glass doors and shutters. 2–3 day lead time.",
+      "provider": {
+        "@id": "https://grafick.space/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "City",
+          "name": "Secunderabad"
+        }
+      ],
+      "url": "https://grafick.space/",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "INR",
+          "minPrice": "90",
+          "maxPrice": "150",
+          "unitText": "SQFT",
+          "unitCode": "FTK"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://grafick.space/#service-repair",
+      "name": "Sign board repair and LED refit",
+      "serviceType": "Sign board repair",
+      "description": "LED module replacement, driver change, acrylic re-facing and frame repair for existing boards. Survey first, quoted after.",
+      "provider": {
+        "@id": "https://grafick.space/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "City",
+          "name": "Secunderabad"
+        }
+      ],
+      "url": "https://grafick.space/"
     },
     {
       "@type": "WebSite",
@@ -1238,22 +1546,54 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
       "url": "https://grafick.space/",
       "name": "Grafick Signs",
       "inLanguage": "en-IN",
-      "publisher": {"@id": "https://grafick.space/#business"}
+      "publisher": {
+        "@id": "https://grafick.space/#business"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://grafick.space/#faq",
       "mainEntity": [
-        {"@type":"Question","name":"How much does a glow sign board cost in Hyderabad?",
-         "acceptedAnswer":{"@type":"Answer","text":"A typical 12x3 ft backlit acrylic board runs at ₹450–₹700 per sq ft, so roughly ₹16,000–₹25,000 including frame and installation. Size, LED grade and site access decide the rest. The estimator on this page gives a live range for any size."}},
-        {"@type":"Question","name":"Do you handle COR / GHMC permission?",
-         "acceptedAnswer":{"@type":"Answer","text":"We prepare the board to compliant size and specification and guide you through the paperwork. Approval fees are paid to the authority."}},
-        {"@type":"Question","name":"How long does it take to make a sign board?",
-         "acceptedAnswer":{"@type":"Answer","text":"5–8 working days after design approval for most boards. ACP facades and long frontages take longer. Installation is usually one night."}},
-        {"@type":"Question","name":"Can you repair or refit an existing sign board?",
-         "acceptedAnswer":{"@type":"Answer","text":"Yes — LED module replacement, driver change, acrylic re-facing and frame repair. We survey first and tell you honestly if replacement works out cheaper."}},
-        {"@type":"Question","name":"Do you work outside Hyderabad?",
-         "acceptedAnswer":{"@type":"Answer","text":"Yes, for full-frontage and multi-outlet jobs. Call +91 83748 04403 to check travel and installation."}}
+        {
+          "@type": "Question",
+          "name": "How much does a glow sign board cost in Hyderabad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A typical 12x3 ft backlit acrylic board runs at ₹450–₹700 per sq ft, so roughly ₹16,000–₹25,000 including frame and installation. Size, LED grade and site access decide the rest. The estimator on this page gives a live range for any size."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle COR / GHMC permission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We prepare the board to compliant size and specification and guide you through the paperwork. Approval fees are paid to the authority."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to make a sign board?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "5–8 working days after design approval for most boards. ACP facades and long frontages take longer. Installation is usually one night."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you repair or refit an existing sign board?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — LED module replacement, driver change, acrylic re-facing and frame repair. We survey first and tell you honestly if replacement works out cheaper."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work outside Hyderabad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for full-frontage and multi-outlet jobs. Call +91 83748 04403 to check travel and installation."
+          }
+        }
       ]
     }
   ]
