@@ -55,6 +55,7 @@ Worked example: a 12 ft × 3 ft (36 sq ft) backlit acrylic board prices at rough
 ## Links
 
 - [Homepage](https://grafick.space/) — board types, live price estimator, process, FAQ
+- [Sign boards in Kukatpally](https://grafick.space/areas/kukatpally/) — area page: board types with rates, local frontage notes (NH-65 and the metro line, KPHB phases, JNTU-side strips, Nizampet/Bachupally/Miyapur), process, 2 FAQs
 - [Free demo websites built for Hyderabad shops](https://grafick.space/demos/) — 15 live shop website previews
 - [Google Maps listing](https://www.google.com/maps/search/?api=1&query=Grafick+Signs+Hanuman+Tekdi+Abids+Hyderabad)
 - [WhatsApp](https://wa.me/918374804403)
