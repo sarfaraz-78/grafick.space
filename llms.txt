@@ -69,6 +69,7 @@ Worked example: a 12 ft × 3 ft (36 sq ft) backlit acrylic board prices at rough
 Live pages today (service pages per board type and guides are added one at a time; this list is updated with each):
 
 - https://grafick.space/ — homepage: six board types, live price estimator, process, FAQ
+- https://grafick.space/services/glow-sign-boards/ — service page: backlit acrylic glow sign boards — rates by size, what goes inside a board, shop types, GHMC rules and Telugu lettering, 4 FAQs
 - https://grafick.space/areas/kukatpally/ — area page: Kukatpally, KPHB, Nizampet, Miyapur
 - https://grafick.space/areas/madhapur/ — area page: Madhapur, glass frontages, one-way vision
 - https://grafick.space/demos/ — free demo websites built for Hyderabad shops
