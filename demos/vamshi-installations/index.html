@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vamshi Installations — Computer Services, Ameerpet, Hyderabad</title>
+<meta name="description" content="Software installation, system setup, upgrades, repairs and training in SAP, RPA, MS Office and basic computing. Ameerpet, Hyderabad. Call +91 94404 46603.">
+<meta name="theme-color" content="#0E1110">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E1110'/%3E%3Cpath d='M8 8l8 17 8-17' fill='none' stroke='%23C6F04A' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Vamshi Installations","alternateName":"Vamshi Software Installations","telephone":"+91 94404 46603","address":{"@type":"PostalAddress","streetAddress":"A-1052, 5th Floor, 506/A, Nilgiri Block, Aditya Enclave, Ameerpet","addressLocality":"Hyderabad","postalCode":"500016","addressCountry":"IN"},"openingHours":"Mo-Sa 08:00-22:00"}
+</script>
+<style>
+/* ============ tokens ============ */
+:root{
+  --graphite:#0E1110;
+  --graphite-2:#141917;
+  --bone:#F4F1E8;
+  --bone-2:#ECE8DC;
+  --lime:#C6F04A;
+  --ink:#161A18;
+  --slate:#6B7168;
+  --slate-ink:#5A6057;
+  --bone-mute:#AFB5AB;
+  --bone-dim:#8E948A;
+
+  /* dark surfaces */
+  --dk-bg:var(--graphite);
+  --dk-fg:var(--bone);
+  --dk-muted:var(--bone-mute);
+  --dk-border:color-mix(in oklab, var(--bone) 15%, transparent);
+
+  /* light surfaces */
+  --lt-bg:var(--bone);
+  --lt-fg:var(--ink);
+  --lt-muted:var(--slate-ink);
+  --lt-border:color-mix(in oklab, var(--ink) 15%, transparent);
+
+  /* derived states via relative oklch, with flat fallback */
+  --lime-hi:var(--lime);
+  --lime-hi:oklch(from var(--lime) calc(l + 0.05) c h);
+  --lime-lo:var(--lime);
+  --lime-lo:oklch(from var(--lime) calc(l - 0.07) c h);
+
+  --font-display:'Space Grotesk','Helvetica Neue','Segoe UI',sans-serif;
+  --font-body:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
+
+  --pad-x:clamp(20px, 5vw, 64px);
+  --header-h:64px;
+  --ease:cubic-bezier(.23,1,.32,1);
+  --max:1440px;
+}
+
+/* ============ base ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{
+  margin:0;
+  background:var(--lt-bg);
+  color:var(--lt-fg);
+  font-family:var(--font-body);
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block}
+section[id]{scroll-margin-top:var(--header-h)}
+#top{scroll-margin-top:0}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0}
+::selection{background:var(--lime);color:var(--ink)}
+
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:2px}
+.svc :focus-visible,.train :focus-visible{outline-color:var(--ink)}
+.skip{position:absolute;left:16px;top:-80px;z-index:120;background:var(--lime);color:var(--ink);padding:12px 18px;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:top .2s var(--ease)}
+.skip:focus{top:12px}
+
+.mono{font-family:var(--font-mono)}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding-left:var(--pad-x);padding-right:var(--pad-x)}
+
+/* dot-grid texture at ~4% opacity */
+.grid-tex{position:relative;isolation:isolate}
+.grid-tex::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='1.5' cy='1.5' r='1' fill='%23F4F1E8'/%3E%3C/svg%3E");
+  opacity:.045;
+}
+.grid-tex > *{position:relative;z-index:1}
+.grid-tex-light{position:relative;isolation:isolate}
+.grid-tex-light::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='1.5' cy='1.5' r='1' fill='%23161A18'/%3E%3C/svg%3E");
+  opacity:.04;
+}
+.grid-tex-light > *{position:relative;z-index:1}
+
+.kicker{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--font-mono);font-size:11px;font-weight:500;
+  letter-spacing:.16em;text-transform:uppercase;line-height:1;
+  margin:0 0 22px;
+}
+.tick{display:inline-block;width:8px;height:8px;background:var(--lime);flex:0 0 auto}
+.tick-dark{display:inline-block;width:8px;height:8px;background:var(--ink);flex:0 0 auto}
+
+/* ============ buttons ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:50px;padding:0 22px;
+  border:1px solid transparent;border-radius:2px;
+  font-family:var(--font-mono);font-size:12.5px;font-weight:500;
+  letter-spacing:.06em;text-transform:uppercase;line-height:1;
+  text-decoration:none;white-space:nowrap;cursor:pointer;
+  transition:background-color .22s var(--ease),color .22s var(--ease),border-color .22s var(--ease),transform .22s var(--ease);
+}
+.btn svg{width:16px;height:16px;flex:0 0 auto}
+.btn:active{transform:translateY(1px)}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-lime:hover{background:var(--lime-hi)}
+.btn-ghost{background:transparent;color:var(--bone);border-color:color-mix(in oklab, var(--bone) 32%, transparent)}
+.btn-ghost:hover{background:color-mix(in oklab, var(--bone) 11%, transparent);border-color:color-mix(in oklab, var(--bone) 68%, transparent);color:var(--bone)}
+
+/* ============ header ============ */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:var(--graphite);
+  border-bottom:1px solid var(--dk-border);
+}
+.head-in{
+  max-width:var(--max);margin:0 auto;height:var(--header-h);
+  padding:0 var(--pad-x);
+  display:flex;align-items:center;gap:24px;
+}
+.brand{display:flex;flex-direction:column;gap:3px;text-decoration:none;margin-right:auto;min-width:0}
+.brand-name{
+  font-family:var(--font-display);font-weight:700;font-size:14px;
+  letter-spacing:.07em;line-height:1;color:var(--bone);white-space:nowrap;
+}
+.brand-kick{
+  font-family:var(--font-mono);font-weight:400;font-size:8.5px;
+  letter-spacing:.18em;line-height:1;color:var(--bone-dim);white-space:nowrap;
+}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{
+  position:relative;padding:10px 0;
+  font-family:var(--font-mono);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;text-decoration:none;
+  color:var(--bone-mute);transition:color .2s var(--ease);
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:1px;
+  background:var(--lime);transform:scaleX(0);transform-origin:left;
+  transition:transform .28s var(--ease);
+}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--bone)}
+.nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
+.head-call{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  height:40px;padding:0 18px;
+  border:1px solid color-mix(in oklab, var(--lime) 72%, transparent);border-radius:999px;
+  font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.04em;
+  color:var(--lime);text-decoration:none;white-space:nowrap;
+  transition:background-color .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease);
+}
+.head-call:hover{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;
+  display:grid;grid-template-columns:55% 45%;
+  min-height:calc(100vh - var(--header-h));
+  min-height:calc(100svh - var(--header-h));
+  background:var(--graphite);color:var(--bone);
+  overflow:hidden;
+}
+.hero-copy{
+  display:flex;flex-direction:column;
+  padding:clamp(40px, 7vh, 88px) 40px 22px var(--pad-x);
+}
+.eyebrow{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  font-family:var(--font-mono);font-size:11px;font-weight:500;
+  letter-spacing:.15em;color:var(--bone-mute);line-height:1.4;
+  margin-bottom:clamp(24px, 4vh, 40px);
+}
+.eyebrow .tick{width:9px;height:9px}
+.hero h1{
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(2.5rem, 6vw, 5.5rem);
+  line-height:1.0;letter-spacing:-.03em;
+  color:var(--bone);
+  margin-bottom:clamp(20px, 3vh, 28px);
+}
+.hero h1 .dot{color:var(--lime)}
+.lede{
+  max-width:44ch;
+  font-size:17px;line-height:1.62;color:var(--bone-mute);
+  margin-bottom:clamp(26px, 4vh, 36px);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{
+  margin-top:auto;padding-top:16px;
+  border-top:1px solid var(--dk-border);
+  display:flex;align-items:center;gap:10px;
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;
+  color:var(--bone-dim);white-space:nowrap;
+}
+.hero-meta .sep{color:var(--bone-dim)}
+.hero-media{position:relative;margin:0;overflow:hidden;background:var(--graphite);min-height:100%}
+.hero-media img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:52% 42%;
+  filter:saturate(.86) contrast(1.05) brightness(.84);
+}
+.hero-media::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(90deg, var(--graphite) 0%, color-mix(in oklab, var(--graphite) 62%, transparent) 11%, transparent 44%),
+    linear-gradient(0deg, color-mix(in oklab, var(--graphite) 80%, transparent) 0%, transparent 32%);
+}
+.hero-media .scan{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:repeating-linear-gradient(180deg, rgba(14,17,16,.55) 0 1px, transparent 1px 5px);
+  opacity:.14;
+}
+.fig-tag{
+  position:absolute;right:20px;bottom:20px;z-index:2;
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 12px;border:1px solid var(--dk-border);border-radius:2px;
+  background:color-mix(in oklab, var(--graphite) 90%, transparent);
+  font-family:var(--font-mono);font-size:10px;font-weight:500;letter-spacing:.15em;
+  color:var(--bone);line-height:1;white-space:nowrap;
+}
+.fig-tag i{width:6px;height:6px;background:var(--lime);display:inline-block}
+
+/* ============ ticker ============ */
+.ticker{
+  background:var(--lime);color:var(--ink);
+  border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+  overflow:hidden;padding:13px 0;
+}
+.ticker-track{display:flex;width:max-content;animation:ticker 42s linear infinite;will-change:transform}
+.ticker-group{
+  flex:0 0 auto;white-space:nowrap;
+  font-family:var(--font-mono);font-size:12.5px;font-weight:500;
+  letter-spacing:.12em;line-height:1;
+}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes ticker{to{transform:translateX(-50%)}}
+
+/* ============ shared section heads ============ */
+.sec-title{
+  font-family:var(--font-display);font-weight:500;
+  letter-spacing:-.03em;line-height:1.02;color:var(--ink);
+}
+
+/* ============ services ============ */
+.svc{
+  background:var(--lt-bg);color:var(--lt-fg);
+  padding:clamp(64px, 9vw, 120px) 0 clamp(56px, 7vw, 96px);
+}
+.svc-grid{
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+  gap:clamp(32px, 6vw, 96px);align-items:start;
+}
+.svc-head{position:sticky;top:calc(var(--header-h) + 28px);align-self:start}
+.svc-head .kicker{color:var(--lt-muted)}
+.svc-head h2{font-size:clamp(2.25rem, 3.8vw, 3.5rem);margin-bottom:18px}
+.svc-sub{max-width:34ch;font-size:16px;line-height:1.6;color:var(--lt-muted)}
+.svc-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--lt-border)}
+.svc-row{
+  display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 22px;
+  padding:24px 14px 24px 0;
+  border-top:1px solid var(--lt-border);
+  transition:background-color .28s var(--ease),padding-left .28s var(--ease);
+}
+.svc-idx{
+  width:38px;height:38px;margin-top:1px;
+  display:grid;place-items:center;
+  border:1px solid color-mix(in oklab, var(--ink) 28%, transparent);border-radius:2px;
+  font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.04em;
+  color:var(--ink);
+  transition:background-color .28s var(--ease),color .28s var(--ease),border-color .28s var(--ease);
+}
+.svc-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:6px 32px;align-items:start}
+.svc-main h3{
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.125rem, 1.55vw, 1.375rem);
+  line-height:1.28;letter-spacing:-.012em;color:var(--ink);
+}
+.svc-main p{font-size:15px;line-height:1.58;color:var(--lt-muted);padding-top:3px}
+@media (hover:hover){
+  .svc-row:hover{background:color-mix(in oklab, var(--ink) 4.5%, transparent);padding-left:14px}
+  .svc-row:hover .svc-idx{background:var(--ink);color:var(--lime);border-color:var(--ink)}
+}
+.svc-note{
+  margin-top:22px;
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.015em;
+  color:var(--lt-muted);
+}
+.svc-note a{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.svc-note a:hover{text-decoration-thickness:2px}
+
+/* ============ triptych ============ */
+.trip{
+  background:var(--graphite);color:var(--bone);
+  padding:clamp(44px, 5vw, 64px) 0;
+  overflow:hidden;
+}
+.trip-track{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+  max-width:var(--max);margin:0 auto;padding:0 var(--pad-x);
+}
+.trip-card{margin:0;min-width:0}
+.trip-card img{
+  width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px;
+  filter:saturate(.88) contrast(1.04) brightness(.9);
+  transition:filter .4s var(--ease);
+}
+.trip-card figcaption{
+  display:flex;align-items:center;margin-top:12px;
+  font-family:var(--font-mono);font-size:11px;font-weight:500;
+  letter-spacing:.14em;color:var(--bone);line-height:1;
+}
+.t-num{color:var(--bone-dim);margin-right:6px}
+.t-sep{color:var(--bone-dim);margin-right:6px}
+@media (hover:hover){
+  .trip-card:hover img{filter:saturate(1) contrast(1.04) brightness(1.04)}
+}
+
+/* ============ training ============ */
+.train{
+  background:var(--lt-bg);color:var(--lt-fg);
+  border-top:1px solid var(--lt-border);
+  padding:clamp(64px, 9vw, 120px) 0 clamp(56px, 7vw, 84px);
+}
+.train-grid{
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:clamp(28px, 5vw, 80px);align-items:start;
+}
+.train h2{font-size:clamp(2rem, 4.1vw, 3.375rem);margin-bottom:0}
+.train-body{padding-top:34px}
+.train-body p{max-width:54ch}
+.train-lead{font-size:18px;line-height:1.62;color:var(--ink);margin-bottom:16px}
+.train-sub{font-size:16px;line-height:1.66;color:var(--lt-muted);margin-bottom:24px}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0}
+.tags li{
+  padding:9px 13px;border:1px solid color-mix(in oklab, var(--ink) 24%, transparent);border-radius:2px;
+  font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink);line-height:1;
+}
+.train-note{
+  padding-top:16px;border-top:1px solid var(--lt-border);
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.02em;color:var(--ink);
+}
+.train-note a{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.train-note a:hover{text-decoration-thickness:2px}
+.facts{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  margin:clamp(40px, 5vw, 64px) 0 0;padding:0;
+  border-top:1px solid var(--lt-border);
+}
+.facts > div{padding:22px 20px 4px 0;min-width:0}
+.facts > div + div{border-left:1px solid var(--lt-border);padding-left:24px}
+.facts dt{
+  font-family:var(--font-mono);font-size:10.5px;font-weight:500;
+  letter-spacing:.16em;color:var(--lt-muted);margin-bottom:9px;
+}
+.facts dd{
+  margin:0;font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.05rem, 1.5vw, 1.375rem);letter-spacing:-.012em;line-height:1.25;color:var(--ink);
+}
+
+/* ============ visit ============ */
+.visit{
+  background:var(--graphite);color:var(--bone);
+  padding:clamp(72px, 10vw, 132px) 0 clamp(64px, 8vw, 112px);
+  overflow:hidden;
+}
+.visit-grid{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:clamp(36px, 6vw, 96px);align-items:start;
+}
+.visit .kicker{color:var(--bone-dim)}
+.visit h2{
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(2rem, 4.6vw, 4rem);
+  line-height:1.02;letter-spacing:-.03em;color:var(--bone);
+  margin-bottom:clamp(24px, 3vw, 32px);
+}
+.addr{
+  font-style:normal;
+  font-family:var(--font-display);font-weight:400;
+  font-size:clamp(1.1875rem, 2.3vw, 1.75rem);
+  line-height:1.36;letter-spacing:-.012em;color:var(--bone);
+  margin-bottom:clamp(28px, 4vw, 40px);
+}
+.hours{border-top:1px solid var(--dk-border);padding-top:18px;max-width:360px}
+.hours .label{
+  display:block;font-family:var(--font-mono);font-size:10px;font-weight:500;
+  letter-spacing:.18em;color:var(--bone-dim);margin-bottom:9px;
+}
+.hours p:not(.note){
+  font-family:var(--font-display);font-weight:500;font-size:20px;
+  letter-spacing:-.01em;line-height:1.2;color:var(--bone);margin-bottom:7px;
+}
+.hours .note{font-family:var(--font-mono);font-size:11px;letter-spacing:.02em;color:var(--bone-dim);line-height:1.5}
+.visit-side{
+  padding-left:clamp(0px, 4vw, 56px);
+  border-left:1px solid var(--dk-border);
+}
+.visit-side .label{
+  display:block;font-family:var(--font-mono);font-size:10px;font-weight:500;
+  letter-spacing:.18em;color:var(--bone-dim);margin-bottom:10px;
+}
+.big-phone{
+  display:inline-block;
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(2rem, 3.5vw, 3.125rem);
+  line-height:1.05;letter-spacing:-.025em;color:var(--bone);
+  text-decoration:none;white-space:nowrap;
+  padding-bottom:6px;
+  border-bottom:2px solid color-mix(in oklab, var(--bone) 28%, transparent);
+  margin-bottom:20px;
+  transition:color .22s var(--ease),border-color .22s var(--ease);
+}
+.big-phone:hover{color:var(--lime);border-color:var(--lime)}
+.visit-note{max-width:38ch;font-size:15px;line-height:1.62;color:var(--bone-mute);margin-bottom:26px}
+.visit-cta{display:flex;flex-wrap:wrap;gap:10px}
+.visit-cta .btn svg{width:15px;height:15px}
+
+/* ============ footer ============ */
+.foot{background:var(--graphite);border-top:1px solid var(--dk-border);padding:26px 0 28px;color:var(--bone-dim)}
+.foot-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
+.foot p{margin:0;font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;line-height:1.5}
+.foot a{color:var(--bone-mute);text-decoration:none;transition:color .2s var(--ease)}
+.foot a:hover{color:var(--lime);text-decoration:underline;text-underline-offset:3px}
+.foot .foot-phone{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;color:var(--bone)}
+
+/* ============ mobile sticky bar ============ */
+.mobile-bar{
+  display:none;
+  position:fixed;left:0;right:0;bottom:0;z-index:70;
+  grid-template-columns:1fr 1fr;gap:10px;
+  padding:10px var(--pad-x) calc(10px + env(safe-area-inset-bottom, 0px));
+  background:var(--graphite);border-top:1px solid var(--dk-border);
+}
+.mobile-bar .btn{width:100%;min-height:48px;padding:0 10px;font-size:12px;letter-spacing:.08em}
+.js .mobile-bar{
+  transform:translateY(110%);visibility:hidden;
+  transition:transform .36s var(--ease),visibility 0s linear .36s;
+}
+.js .mobile-bar.is-on{transform:none;visibility:visible;transition:transform .36s var(--ease),visibility 0s}
+
+/* ============ reveal motion ============ */
+.js [data-reveal]{
+  opacity:0;transform:translateY(16px);
+  transition:opacity .6s var(--ease) var(--d, 0s),transform .6s var(--ease) var(--d, 0s);
+}
+.js [data-reveal].is-in{opacity:1;transform:none}
+
+/* ============ responsive ============ */
+@media (max-width:980px){
+  .svc-head{position:static}
+}
+@media (max-width:900px){
+  .nav{display:none}
+}
+@media (max-width:860px){
+  :root{--header-h:60px}
+  .head-in{gap:10px}
+  .brand-name{font-size:13px}
+  .brand-kick{font-size:8px;letter-spacing:.15em}
+  .head-call{height:44px;padding:0 14px;font-size:11px;letter-spacing:.02em}
+
+  .hero{display:flex;flex-direction:column;min-height:0}
+  .hero-copy{padding:36px var(--pad-x) 28px}
+  .hero h1{font-size:clamp(2.5rem, 11.6vw, 3.25rem)}
+  .lede{font-size:16px;max-width:46ch}
+  .hero-meta{margin-top:34px;font-size:10.5px;letter-spacing:.16em}
+  .hero-media{min-height:0;height:min(86vw, 420px)}
+  .hero-media img{object-position:50% 42%}
+  .hero-media::after{
+    background:
+      linear-gradient(180deg, var(--graphite) 0%, color-mix(in oklab, var(--graphite) 42%, transparent) 12%, transparent 34%),
+      linear-gradient(0deg, color-mix(in oklab, var(--graphite) 72%, transparent) 0%, transparent 30%);
+  }
+  .fig-tag{right:var(--pad-x);bottom:16px;font-size:9.5px;padding:8px 10px}
+
+  .svc-grid{grid-template-columns:minmax(0,1fr)}
+  .svc-row{grid-template-columns:42px minmax(0,1fr);gap:0 16px;padding:20px 0}
+  .svc-main{display:block}
+  .svc-main p{margin-top:6px;padding-top:0}
+
+  .trip{padding:36px 0 40px}
+  .trip-track{
+    display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;
+    padding-bottom:14px;
+    scroll-snap-type:x mandatory;scroll-padding-left:var(--pad-x);
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;
+  }
+  .trip-track::-webkit-scrollbar{display:none}
+  .trip-card{flex:0 0 75%;scroll-snap-align:start}
+
+  .train-grid{grid-template-columns:minmax(0,1fr)}
+  .train-body{padding-top:0}
+  .facts{grid-template-columns:minmax(0,1fr)}
+  .facts > div{padding:18px 0 16px}
+  .facts > div + div{border-left:0;border-top:1px solid var(--lt-border);padding-left:0}
+
+  .visit-grid{grid-template-columns:minmax(0,1fr)}
+  .visit-side{
+    padding-left:0;padding-top:32px;border-left:0;
+    border-top:1px solid var(--dk-border);
+  }
+  .mobile-bar{display:grid}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom, 0px))}
+}
+@media (max-width:560px){
+  .hero-cta{display:grid;grid-template-columns:1fr 1fr}
+  .hero-cta .btn{width:100%;padding:0 12px;font-size:12px}
+  .visit-cta{flex-direction:column;align-items:stretch}
+  .visit-cta .btn{width:100%}
+  .foot-in{flex-direction:column;align-items:flex-start;gap:8px}
+}
+@media (max-width:380px){
+  .hero-cta{grid-template-columns:1fr}
+  .head-in{gap:8px;padding-left:12px;padding-right:12px}
+  .brand-name{font-size:11px;letter-spacing:.05em}
+  .brand-kick{font-size:7.5px;letter-spacing:.12em}
+  .head-call{padding:0 10px;font-size:10px}
+  .foot p,.foot .foot-phone{font-size:10px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ticker-track{animation:none}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
+  .js .mobile-bar{transition:none}
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;animation-iteration-count:1 !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head" data-od-id="site-header">
+  <div class="head-in">
+    <a class="brand" href="#top" aria-label="Vamshi Installations — back to top" data-od-id="wordmark">
+      <span class="brand-name">VAMSHI INSTALLATIONS</span>
+      <span class="brand-kick">AMEERPET · HYDERABAD</span>
+    </a>
+    <nav class="nav" aria-label="Primary" data-od-id="header-nav">
+      <a href="#services" data-nav>Services</a>
+      <a href="#training" data-nav>Training</a>
+      <a href="#visit" data-nav>Visit</a>
+    </nav>
+    <a class="head-call" href="tel:+919440446603" data-od-id="header-call">Call +91 94404 46603</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero grid-tex" id="top" data-od-id="hero">
+    <div class="hero-copy">
+      <p class="eyebrow mono" data-od-id="hero-eyebrow"><i class="tick" aria-hidden="true"></i>COMPUTER SERVICES · AMEERPET, HYDERABAD</p>
+      <h1 data-od-id="hero-title">Installed right.<br>Running right<span class="dot">.</span></h1>
+      <p class="lede" data-od-id="hero-lede">Software installation, system setup, upgrades and repairs — plus training in SAP, RPA and everyday computing, from the heart of Ameerpet.</p>
+      <div class="hero-cta" data-od-id="hero-cta">
+        <a class="btn btn-lime" href="tel:+919440446603" data-od-id="hero-call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call now
+        </a>
+        <a class="btn btn-ghost" href="https://wa.me/919440446603?text=Hi%20Vamshi%20Installations%2C%20I%20need%20help%20with" target="_blank" rel="noopener" data-od-id="hero-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.37l-.36-.22-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.23-6.16-3.48-8.41z"/></svg>
+          WhatsApp us
+        </a>
+      </div>
+      <p class="hero-meta mono" data-od-id="hero-meta">SOFTWARE<span class="sep">·</span>SYSTEMS<span class="sep">·</span>TRAINING</p>
+    </div>
+    <figure class="hero-media" data-od-id="hero-media">
+      <img src="img/hero.jpg" width="1080" height="1350" alt="An opened desktop computer on its side, exposing the green motherboard, CPU heatsink, multicoloured wiring and drive bays." fetchpriority="high" decoding="async">
+      <span class="scan" aria-hidden="true"></span>
+      <figcaption class="fig-tag mono"><i aria-hidden="true"></i>FIG. 01 — OPEN-FRAME CHECK</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ TICKER ============ -->
+  <section class="ticker" aria-label="Software installs, SAP, RPA, OS setup, upgrades, repairs, training" data-od-id="ticker">
+    <div class="ticker-track" aria-hidden="true">
+      <span class="ticker-group">SOFTWARE INSTALLS · SAP · RPA · OS SETUP · UPGRADES · REPAIRS · TRAINING · SOFTWARE INSTALLS · SAP · RPA · OS SETUP · UPGRADES · REPAIRS · TRAINING · SOFTWARE INSTALLS · SAP · RPA · OS SETUP · UPGRADES · REPAIRS · TRAINING ·</span>
+      <span class="ticker-group">SOFTWARE INSTALLS · SAP · RPA · OS SETUP · UPGRADES · REPAIRS · TRAINING · SOFTWARE INSTALLS · SAP · RPA · OS SETUP · UPGRADES · REPAIRS · TRAINING · SOFTWARE INSTALLS · SAP · RPA · OS SETUP · UPGRADES · REPAIRS · TRAINING ·</span>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="svc grid-tex-light" id="services" data-od-id="services">
+    <div class="wrap svc-grid">
+      <div class="svc-head" data-reveal>
+        <p class="kicker mono"><i class="tick-dark" aria-hidden="true"></i>02 / SERVICES</p>
+        <h2 class="sec-title" data-od-id="services-title">What we do</h2>
+        <p class="svc-sub">Six services, one desk — installation, setup, repair and training in the middle of Ameerpet.</p>
+      </div>
+      <div class="svc-col">
+        <ol class="svc-list">
+          <li class="svc-row" data-od-id="service-01" data-reveal>
+            <span class="svc-idx mono" aria-hidden="true">01</span>
+            <div class="svc-main">
+              <h3>Software installation</h3>
+              <p>SAP, RPA, office suites and business software, installed and configured for your machine.</p>
+            </div>
+          </li>
+          <li class="svc-row" data-od-id="service-02" data-reveal style="--d:.05s">
+            <span class="svc-idx mono" aria-hidden="true">02</span>
+            <div class="svc-main">
+              <h3>Operating system &amp; driver setup</h3>
+              <p>Clean OS installs, driver setup and updates so every component works as it should.</p>
+            </div>
+          </li>
+          <li class="svc-row" data-od-id="service-03" data-reveal style="--d:.1s">
+            <span class="svc-idx mono" aria-hidden="true">03</span>
+            <div class="svc-main">
+              <h3>New computer setup &amp; hardware upgrades</h3>
+              <p>New machines configured from box to desk — plus SSD, RAM and component upgrades.</p>
+            </div>
+          </li>
+          <li class="svc-row" data-od-id="service-04" data-reveal style="--d:.15s">
+            <span class="svc-idx mono" aria-hidden="true">04</span>
+            <div class="svc-main">
+              <h3>Diagnostics &amp; repair</h3>
+              <p>Find the fault, explain it plainly, and repair what can be repaired.</p>
+            </div>
+          </li>
+          <li class="svc-row" data-od-id="service-05" data-reveal style="--d:.2s">
+            <span class="svc-idx mono" aria-hidden="true">05</span>
+            <div class="svc-main">
+              <h3>Data backup &amp; recovery</h3>
+              <p>Back up what matters, and recover files from machines that will not start.</p>
+            </div>
+          </li>
+          <li class="svc-row" data-od-id="service-06" data-reveal style="--d:.25s">
+            <span class="svc-idx mono" aria-hidden="true">06</span>
+            <div class="svc-main">
+              <h3>Training &amp; coaching</h3>
+              <p>SAP, RPA, MS Office and basic computing, taught at a pace that sticks.</p>
+            </div>
+          </li>
+        </ol>
+        <p class="svc-note" data-od-id="services-note">Don't see what you need? <a href="tel:+919440446603">Call and ask.</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PHOTO TRIPTYCH ============ -->
+  <section class="trip grid-tex" aria-label="Hardware, everyday computing, software and code" data-od-id="photo-band">
+    <div class="trip-track">
+      <figure class="trip-card" data-reveal data-od-id="photo-hardware">
+        <img src="img/board.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Macro close-up of a green printed circuit board with a red jumper cap, silver capacitors and a connector port.">
+        <figcaption><span class="t-num">01</span><span class="t-sep">/</span>HARDWARE</figcaption>
+      </figure>
+      <figure class="trip-card" data-reveal style="--d:.08s" data-od-id="photo-everyday">
+        <img src="img/keys.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Close-up of a mechanical keyboard with round, translucent keycaps lit by multicoloured RGB backlighting.">
+        <figcaption><span class="t-num">02</span><span class="t-sep">/</span>EVERYDAY COMPUTING</figcaption>
+      </figure>
+      <figure class="trip-card" data-reveal style="--d:.16s" data-od-id="photo-code">
+        <img src="img/code.jpg" width="1080" height="1350" loading="lazy" decoding="async" alt="Open laptop on a table showing a dark code editor on screen, with the sea and a low sun behind it.">
+        <figcaption><span class="t-num">03</span><span class="t-sep">/</span>SOFTWARE &amp; CODE</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ TRAINING ============ -->
+  <section class="train" id="training" data-od-id="training">
+    <div class="wrap train-grid">
+      <div class="train-head" data-reveal>
+        <p class="kicker mono"><i class="tick-dark" aria-hidden="true"></i>03 / TRAINING</p>
+        <h2 class="sec-title" data-od-id="training-title">Learn it properly — right here in Ameerpet.</h2>
+      </div>
+      <div class="train-body" data-reveal style="--d:.08s">
+        <p class="train-lead">Alongside installations and repairs, Vamshi Installations runs practical training and coaching in SAP, RPA and MS Office — hands-on sessions built around the work you actually need to do, whether you are starting out or adding a skill.</p>
+        <p class="train-sub">New to computers altogether? Start with basic computing — files, typing, email, internet, spreadsheets and everyday troubleshooting — and build up from there at a pace that suits you.</p>
+        <ul class="tags" aria-label="Training subjects">
+          <li>SAP</li>
+          <li>RPA</li>
+          <li>MS Office</li>
+          <li>Basic computing</li>
+        </ul>
+        <p class="train-note" data-od-id="training-note">Batch timings and fees — <a href="tel:+919440446603">call</a> or <a href="https://wa.me/919440446603" target="_blank" rel="noopener">WhatsApp</a></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <dl class="facts" data-od-id="facts-strip" data-reveal>
+        <div>
+          <dt>LOCATION</dt>
+          <dd>Ameerpet · Hyderabad</dd>
+        </div>
+        <div>
+          <dt>HOURS</dt>
+          <dd>Mon-Sat, 8 AM - 10 PM</dd>
+        </div>
+        <div>
+          <dt>PRICING</dt>
+          <dd>Call for a quote</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="visit grid-tex" id="visit" data-od-id="visit">
+    <div class="wrap visit-grid">
+      <div class="visit-main" data-reveal>
+        <p class="kicker mono"><i class="tick" aria-hidden="true"></i>04 / VISIT</p>
+        <h2 data-od-id="visit-title">Come in. Or call first.</h2>
+        <address class="addr" data-od-id="visit-address">A-1052, 5th Floor, 506/A, Nilgiri Block,<br>Aditya Enclave, Ameerpet,<br>Hyderabad - 500016</address>
+        <div class="hours" data-od-id="visit-hours">
+          <span class="label mono">HOURS</span>
+          <p>Mon - Sat, 8 AM - 10 PM</p>
+          <p class="note">As listed - please call to confirm</p>
+        </div>
+      </div>
+      <div class="visit-side" data-reveal style="--d:.1s">
+        <span class="label mono">PHONE</span>
+        <a class="big-phone" href="tel:+919440446603" data-od-id="visit-phone">+91 94404 46603</a>
+        <p class="visit-note">Prefer to talk it through first? Call during shop hours and describe the problem — we will tell you what it needs.</p>
+        <div class="visit-cta">
+          <a class="btn btn-lime" href="https://wa.me/919440446603" target="_blank" rel="noopener" data-od-id="visit-whatsapp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.37l-.36-.22-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.23-6.16-3.48-8.41z"/></svg>
+            WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Vamshi+Installations+Aditya+Enclave+Ameerpet+Hyderabad" target="_blank" rel="noopener" data-od-id="visit-maps">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" data-od-id="site-footer">
+  <div class="wrap foot-in">
+    <p data-od-id="footer-brand">VAMSHI INSTALLATIONS · AMEERPET, HYDERABAD</p>
+    <a class="foot-phone" href="tel:+919440446603" data-od-id="footer-phone">+91 94404 46603</a>
+    <p><a href="https://grafick.space" target="_blank" rel="noopener" data-od-id="footer-credit">Site by Grafick · grafick.space</a></p>
+  </div>
+</footer>
+
+<!-- ============ MOBILE STICKY BAR ============ -->
+<nav class="mobile-bar" aria-label="Quick contact" data-od-id="mobile-bar">
+  <a class="btn btn-lime" href="tel:+919440446603" data-od-id="mobilebar-call">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call
+  </a>
+  <a class="btn btn-ghost" href="https://wa.me/919440446603?text=Hi%20Vamshi%20Installations%2C%20I%20need%20help%20with" target="_blank" rel="noopener" data-od-id="mobilebar-whatsapp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.37l-.36-.22-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.23-6.16-3.48-8.41z"/></svg>
+    WhatsApp
+  </a>
+</nav>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasIO = 'IntersectionObserver' in window;
+
+  /* Scroll reveals with stagger */
+  var items = document.querySelectorAll('[data-reveal]');
+  if (reduce || !hasIO) {
+    Array.prototype.forEach.call(items, function (el) { el.classList.add('is-in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    Array.prototype.forEach.call(items, function (el) { io.observe(el); });
+  }
+
+  /* Mobile sticky bar: appears once the hero CTAs scroll out of view */
+  var bar = document.querySelector('.mobile-bar');
+  var heroCta = document.querySelector('.hero-cta');
+  if (bar && heroCta && hasIO) {
+    var barIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        bar.classList.toggle('is-on', !entry.isIntersecting);
+      });
+    }, { threshold: 0 });
+    barIO.observe(heroCta);
+  } else if (bar) {
+    bar.classList.add('is-on');
+  }
+
+  /* Scroll spy for primary nav */
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if (hasIO && sections.length) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var id = '#' + entry.target.id;
+        links.forEach(function (a) {
+          if (a.getAttribute('href') === id) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function (s) { spy.observe(s); });
+  }
+})();
+</script>
+<!-- Grafick watermark -->
+<style>
+.grafick-wm{position:fixed;left:18px;bottom:24px;z-index:99999;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:rgba(12,10,18,.82);color:#fff;font-family:Inter,-apple-system,system-ui,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.02em;text-decoration:none;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);box-shadow:0 8px 28px rgba(0,0,0,.30);transition:transform .2s ease,background .2s ease}
+.grafick-wm:hover{transform:translateY(-2px);background:rgba(12,10,18,.96)}
+.grafick-wm .g-dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#ff4da6,#ff8f3f);flex:none}
+@media(max-width:640px){.grafick-wm{left:12px;bottom:78px;padding:7px 12px;font-size:11.5px}}
+</style>
+<a class="grafick-wm" href="https://grafick.space" target="_blank" rel="noopener"><span class="g-dot"></span>Made by Grafick &middot; grafick.space</a>
+</body>
+</html>
