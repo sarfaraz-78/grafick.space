@@ -40,6 +40,7 @@ Rates are indicative starting bands. The final quote follows a free site survey 
 | Sunboard and flex printing | 3–5mm sunboard or 440gsm flex panels for offers, menus and launches | ₹45–₹70 / sq ft | 2–3 days |
 | Vinyl and window graphics | Frosted film, one-way vision and cut vinyl for glass doors and shutters | ₹90–₹150 / sq ft | 2–3 days |
 | Sign board repair and LED refit | LED module replacement, driver change, acrylic re-facing, frame repair | Quoted after survey | 1–3 days |
+| Name plates and cabin signs | 3mm acrylic, brushed stainless steel or engraved brass plates for office doors, cabins, reception desks and flats; quoted per plate | Quoted per plate after you send the list | 2–4 working days |
 
 Worked example: a 12 ft × 3 ft (36 sq ft) backlit acrylic board prices at roughly ₹16,200–₹25,200 including frame and installation. A same-size ACP facade with lettering prices at roughly ₹9,400–₹13,700.
 
@@ -71,6 +72,7 @@ Live pages today (service pages per board type and guides are added one at a tim
 - https://grafick.space/ — homepage: six board types, live price estimator, process, FAQ
 - https://grafick.space/services/glow-sign-boards/ — service page: backlit acrylic glow sign boards — rates by size, what goes inside a board, shop types, GHMC rules and Telugu lettering, 4 FAQs
 - https://grafick.space/services/3d-led-letters/ — service page: built-up 3D LED channel letters — rates by lettering run and letter height, front-lit vs halo-lit, mounting on ACP, glass and masonry, power and weatherproofing, 4 FAQs
+- https://grafick.space/services/name-plates/ — service page: name plates and cabin signs (acrylic, brushed steel, engraved metal) for offices, cabins and doors — quoted per plate, 2–4 working days, 4 FAQs
 - https://grafick.space/areas/kukatpally/ — area page: Kukatpally, KPHB, Nizampet, Miyapur
 - https://grafick.space/areas/madhapur/ — area page: Madhapur, glass frontages, one-way vision
 - https://grafick.space/demos/ — free demo websites built for Hyderabad shops

@@ -434,6 +434,11 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 .slot-cap b{display:block;color:var(--ink);font-weight:500}
 .entry-more{margin-top:14px;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase}
 .entry-more a{text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
+
+.also{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-top:26px;padding-top:18px;border-top:1px solid var(--rule)}
+.also p{font-size:14.5px;color:var(--muted);max-width:72ch;line-height:1.55}
+.also b{color:var(--ink);font-weight:600}
+.also a{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -732,6 +737,11 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
         </article>
 
       </div>
+      <div class="also">
+        <p><b>Also made in the same workshop:</b> name plates &amp; cabin signs — acrylic, brushed stainless steel and engraved plates for office doors, cabins and reception desks.</p>
+        <a href="/services/name-plates/">Name plates →</a>
+      </div>
+
     </div>
   </section>
 
@@ -1060,6 +1070,10 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
           <summary><span class="qn">05</span><span class="qt">Do you work outside Hyderabad?</span><span class="mk" aria-hidden="true"></span></summary>
           <div class="ans"><p>Yes, for full-frontage and multi-outlet jobs. Call to check travel and installation.</p></div>
         </details>
+        <details data-od-id="faq-nameplates">
+          <summary><span class="qn">06</span><span class="qt">Do you make name plates and cabin signs?</span><span class="mk" aria-hidden="true"></span></summary>
+          <div class="ans"><p>Yes — acrylic, brushed stainless steel and engraved plates for office doors, cabins and reception desks, quoted per plate. Artwork proof in 1–2 days, plates in 2–4 working days. Send the list of names on WhatsApp.</p></div>
+        </details>
       </div>
     </div>
   </section>
@@ -1325,6 +1339,13 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
             "item": {
               "@id": "https://grafick.space/#service-repair"
             }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@id": "https://grafick.space/#service-nameplates"
+            }
           }
         ]
       }
@@ -1529,6 +1550,21 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
       "url": "https://grafick.space/"
     },
     {
+      "@type": "Service",
+      "@id": "https://grafick.space/#service-nameplates",
+      "name": "Name plates and cabin signs",
+      "serviceType": "Name plate fabrication and installation",
+      "description": "Acrylic, brushed stainless steel and engraved name plates for office doors, cabins, reception desks and flats. Quoted per plate; artwork proof in 1–2 days; made in 2–4 working days.",
+      "provider": {
+        "@id": "https://grafick.space/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Hyderabad"
+      },
+      "url": "https://grafick.space/services/name-plates/"
+    },
+    {
       "@type": "WebSite",
       "@id": "https://grafick.space/#website",
       "url": "https://grafick.space/",
@@ -1580,6 +1616,14 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes, for full-frontage and multi-outlet jobs. Call +91 83748 04403 to check travel and installation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you make name plates and cabin signs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — acrylic, brushed stainless steel and engraved plates for office doors, cabins and reception desks, quoted per plate. Artwork proof in 1–2 days, plates in 2–4 working days. Send the list of names on WhatsApp."
           }
         }
       ]
