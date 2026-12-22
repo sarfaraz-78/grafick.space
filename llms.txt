@@ -70,6 +70,7 @@ Live pages today (service pages per board type and guides are added one at a tim
 
 - https://grafick.space/ — homepage: six board types, live price estimator, process, FAQ
 - https://grafick.space/services/glow-sign-boards/ — service page: backlit acrylic glow sign boards — rates by size, what goes inside a board, shop types, GHMC rules and Telugu lettering, 4 FAQs
+- https://grafick.space/services/3d-led-letters/ — service page: built-up 3D LED channel letters — rates by lettering run and letter height, front-lit vs halo-lit, mounting on ACP, glass and masonry, power and weatherproofing, 4 FAQs
 - https://grafick.space/areas/kukatpally/ — area page: Kukatpally, KPHB, Nizampet, Miyapur
 - https://grafick.space/areas/madhapur/ — area page: Madhapur, glass frontages, one-way vision
 - https://grafick.space/demos/ — free demo websites built for Hyderabad shops
@@ -79,6 +80,7 @@ Live pages today (service pages per board type and guides are added one at a tim
 - [Homepage](https://grafick.space/) — board types, live price estimator, process, FAQ
 - [Sign boards in Kukatpally](https://grafick.space/areas/kukatpally/) — area page: board types with rates, local frontage notes (NH-65 and the metro line, KPHB phases, JNTU-side strips, Nizampet/Bachupally/Miyapur), process, 2 FAQs
 - [Sign boards in Madhapur](https://grafick.space/areas/madhapur/) — area page: board types with rates, local frontage notes (office-park reception walls, glass fronts and one-way vision, retail bays inside larger buildings, Kondapur/Kavuri Hills/Ayyappa Society), process, 2 FAQs
+- [3D LED channel letters](https://grafick.space/services/3d-led-letters/) — service page: built-up 3D LED letters, rates by lettering run, front-lit vs halo-lit, mounting on ACP, glass and masonry, power and weatherproofing
 - [Free demo websites built for Hyderabad shops](https://grafick.space/demos/) — 15 live shop website previews
 - [Google Maps listing](https://www.google.com/maps/search/?api=1&query=Grafick+Signs+Hanuman+Tekdi+Abids+Hyderabad)
 - [WhatsApp](https://wa.me/918374804403)
