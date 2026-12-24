@@ -74,6 +74,7 @@ Live pages today (service pages per board type and guides are added one at a tim
 - https://grafick.space/services/3d-led-letters/ — service page: built-up 3D LED channel letters — rates by lettering run and letter height, front-lit vs halo-lit, mounting on ACP, glass and masonry, power and weatherproofing, 4 FAQs
 - https://grafick.space/services/acp-cladding/ — service page: ACP cladding and shop front elevation — rates by frontage size, sun/dust and the old frontage, 3–4mm sheet on an MS skeleton, joints, lettering on the panel, GHMC note, 4 FAQs
 - https://grafick.space/services/name-plates/ — service page: name plates and cabin signs (acrylic, brushed steel, engraved metal) for offices, cabins and doors — quoted per plate, 2–4 working days, 4 FAQs
+- https://grafick.space/services/sign-board-repair/ — service page: sign board repair and LED refit — what fails on a board (LED modules, driver, water in the box, cracked face, loose letters, tube-lit boxes), tube-to-LED conversion, repair vs replace, same-day survey and night test, 4 FAQs
 - https://grafick.space/areas/kukatpally/ — area page: Kukatpally, KPHB, Nizampet, Miyapur
 - https://grafick.space/areas/madhapur/ — area page: Madhapur, glass frontages, one-way vision
 - https://grafick.space/demos/ — free demo websites built for Hyderabad shops
@@ -85,6 +86,7 @@ Live pages today (service pages per board type and guides are added one at a tim
 - [Sign boards in Madhapur](https://grafick.space/areas/madhapur/) — area page: board types with rates, local frontage notes (office-park reception walls, glass fronts and one-way vision, retail bays inside larger buildings, Kondapur/Kavuri Hills/Ayyappa Society), process, 2 FAQs
 - [ACP cladding](https://grafick.space/services/acp-cladding/) — service page: ACP shop front cladding, rates by frontage size, sheet, skeleton and joint layout, 3D LED or backlit lettering on the panel
 - [3D LED channel letters](https://grafick.space/services/3d-led-letters/) — service page: built-up 3D LED letters, rates by lettering run, front-lit vs halo-lit, mounting on ACP, glass and masonry, power and weatherproofing
+- [Sign board repair and LED refit](https://grafick.space/services/sign-board-repair/) — service page: dead LED modules, drivers, water in the box, cracked acrylic faces, loose letters, tube-to-LED refit, repair vs replace, quoted after a free same-day survey
 - [Free demo websites built for Hyderabad shops](https://grafick.space/demos/) — 15 live shop website previews
 - [Google Maps listing](https://www.google.com/maps/search/?api=1&query=Grafick+Signs+Hanuman+Tekdi+Abids+Hyderabad)
 - [WhatsApp](https://wa.me/918374804403)
