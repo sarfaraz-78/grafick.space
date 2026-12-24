@@ -75,6 +75,7 @@ Live pages today (service pages per board type and guides are added one at a tim
 - https://grafick.space/services/acp-cladding/ — service page: ACP cladding and shop front elevation — rates by frontage size, sun/dust and the old frontage, 3–4mm sheet on an MS skeleton, joints, lettering on the panel, GHMC note, 4 FAQs
 - https://grafick.space/services/name-plates/ — service page: name plates and cabin signs (acrylic, brushed steel, engraved metal) for offices, cabins and doors — quoted per plate, 2–4 working days, 4 FAQs
 - https://grafick.space/services/sign-board-repair/ — service page: sign board repair and LED refit — what fails on a board (LED modules, driver, water in the box, cracked face, loose letters, tube-lit boxes), tube-to-LED conversion, repair vs replace, same-day survey and night test, 4 FAQs
+- https://grafick.space/guides/sign-board-cost-hyderabad/ — guide: shop sign board cost in Hyderabad (2026) — quick rate table for all six board types, worked examples (10×3 pharmacy, 12×4 café, 8×2 clinic, 12×3 kirana), what moves the quote, hidden costs to ask vendors, minimum ₹6,000, 4 pricing FAQs
 - https://grafick.space/areas/kukatpally/ — area page: Kukatpally, KPHB, Nizampet, Miyapur
 - https://grafick.space/areas/madhapur/ — area page: Madhapur, glass frontages, one-way vision
 - https://grafick.space/demos/ — free demo websites built for Hyderabad shops
