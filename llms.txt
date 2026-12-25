@@ -21,6 +21,7 @@
 - **What is the minimum job value?** ₹6,000.
 - **How long does a sign board take?** Design proof about 2 days, fabrication 5–8 working days in the Abids workshop for most boards, installation and night LED testing in one night.
 - **Does Grafick handle GHMC / COR permission?** Grafick prepares the board to compliant size and specification and guides the paperwork, including Telugu lettering layout; approval fees are paid to the authority and approval rests with GHMC.
+- **Where is a shop name board permission applied for in Hyderabad?** Applications go online at advt.ghmc.gov.in and are approved at GHMC circle level by the Deputy Commissioner of the respective circle; Telugu should run prominently alongside English. Rules and fees change — confirm with GHMC before fabrication (guide: https://grafick.space/guides/ghmc-sign-board-rules/).
 - **Where is Grafick and when is it open?** Hanuman Tekdi, Abids, Hyderabad 500001, Telangana — Monday to Saturday, 10:00–20:00 IST, closed Sunday. Phone and WhatsApp +91 83748 04403.
 
 ## Scope
@@ -76,6 +77,7 @@ Live pages today (service pages per board type and guides are added one at a tim
 - https://grafick.space/services/name-plates/ — service page: name plates and cabin signs (acrylic, brushed steel, engraved metal) for offices, cabins and doors — quoted per plate, 2–4 working days, 4 FAQs
 - https://grafick.space/services/sign-board-repair/ — service page: sign board repair and LED refit — what fails on a board (LED modules, driver, water in the box, cracked face, loose letters, tube-lit boxes), tube-to-LED conversion, repair vs replace, same-day survey and night test, 4 FAQs
 - https://grafick.space/guides/sign-board-cost-hyderabad/ — guide: shop sign board cost in Hyderabad (2026) — quick rate table for all six board types, worked examples (10×3 pharmacy, 12×4 café, 8×2 clinic, 12×3 kirana), what moves the quote, hidden costs to ask vendors, minimum ₹6,000, 4 pricing FAQs
+- https://grafick.space/guides/ghmc-sign-board-rules/ — guide: GHMC sign board permission and Telugu name board rules — online portal advt.ghmc.gov.in, circle-level approval by the Deputy Commissioner, 5 stages, 6-document checklist, Telugu alongside English, size/height/projection checks, 4 FAQs
 - https://grafick.space/areas/kukatpally/ — area page: Kukatpally, KPHB, Nizampet, Miyapur
 - https://grafick.space/areas/madhapur/ — area page: Madhapur, glass frontages, one-way vision
 - https://grafick.space/demos/ — free demo websites built for Hyderabad shops
@@ -88,6 +90,7 @@ Live pages today (service pages per board type and guides are added one at a tim
 - [ACP cladding](https://grafick.space/services/acp-cladding/) — service page: ACP shop front cladding, rates by frontage size, sheet, skeleton and joint layout, 3D LED or backlit lettering on the panel
 - [3D LED channel letters](https://grafick.space/services/3d-led-letters/) — service page: built-up 3D LED letters, rates by lettering run, front-lit vs halo-lit, mounting on ACP, glass and masonry, power and weatherproofing
 - [Sign board repair and LED refit](https://grafick.space/services/sign-board-repair/) — service page: dead LED modules, drivers, water in the box, cracked acrylic faces, loose letters, tube-to-LED refit, repair vs replace, quoted after a free same-day survey
+- [GHMC sign board permission and Telugu name board rules](https://grafick.space/guides/ghmc-sign-board-rules/) — guide: where permission is applied for (advt.ghmc.gov.in), circle-level approval, document checklist, Telugu lettering, size and projection
 - [Free demo websites built for Hyderabad shops](https://grafick.space/demos/) — 15 live shop website previews
 - [Google Maps listing](https://www.google.com/maps/search/?api=1&query=Grafick+Signs+Hanuman+Tekdi+Abids+Hyderabad)
 - [WhatsApp](https://wa.me/918374804403)
