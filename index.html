@@ -440,6 +440,20 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 .also b{color:var(--ink);font-weight:600}
 .also a{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px;white-space:nowrap}
 .also-links{display:flex;flex-wrap:wrap;gap:8px 22px}
+
+/* ---------- guides strip ---------- */
+.gstrip{display:grid;grid-template-columns:minmax(0,1fr);margin-top:clamp(26px,3.4vw,40px);border-top:1px solid var(--rule)}
+.gitem{border-bottom:1px solid var(--rule);padding:clamp(20px,2.4vw,28px) 0}
+.gitem a{display:block;text-decoration:none}
+.gitem .gk{display:block;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.gitem h3{font-size:clamp(19px,2.2vw,24px);line-height:1.18;letter-spacing:-.015em;font-weight:600;margin-top:10px;text-wrap:balance}
+.gitem p{font-size:14.5px;line-height:1.55;color:var(--muted);margin-top:8px;max-width:44ch}
+.gitem a:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+@media(min-width:860px){
+  .gstrip{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gitem{padding:clamp(22px,2.4vw,30px) clamp(20px,2.4vw,30px) clamp(22px,2.4vw,30px) 0;border-bottom:0}
+  .gitem + .gitem{padding-left:clamp(20px,2.4vw,30px);border-left:1px solid var(--rule)}
+}
 </style>
 </head>
 <body>
@@ -1038,6 +1052,44 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
         <div class="quote">
           <p class="q-k">03 / Tested at night</p>
           <p class="q-t">Every LED is lit and checked in front of you before handover, and the board leaves with its warranty card.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GUIDES ============ -->
+  <section class="sec" id="guides" data-od-id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">08</span>
+        <div class="h-txt">
+          <p class="eyebrow">Read before you buy</p>
+          <h2>Three guides to the money and the rules</h2>
+        </div>
+        <p class="sec-lede">Written from what we quote at the survey — rates, permissions and which board suits which frontage.</p>
+      </div>
+
+      <div class="gstrip">
+        <div class="gitem">
+          <a href="/guides/sign-board-cost-hyderabad/">
+            <span class="gk">Guide 01 · Cost</span>
+            <h3>What a shop sign board costs in Hyderabad</h3>
+            <p>All six rate bands, four worked examples by shop size, and the costs a cheap quote leaves out.</p>
+          </a>
+        </div>
+        <div class="gitem">
+          <a href="/guides/glow-sign-vs-3d-led-acp/">
+            <span class="gk">Guide 02 · Which board</span>
+            <h3>Glow sign board vs 3D LED letters vs ACP cladding</h3>
+            <p>Side-by-side rates, night look and lead time — plus which of the three suits your shop type.</p>
+          </a>
+        </div>
+        <div class="gitem">
+          <a href="/guides/ghmc-sign-board-rules/">
+            <span class="gk">Guide 03 · Rules</span>
+            <h3>GHMC sign board permission and Telugu rules</h3>
+            <p>The online portal, circle-level approval, the document checklist and Telugu alongside English.</p>
+          </a>
         </div>
       </div>
     </div>
