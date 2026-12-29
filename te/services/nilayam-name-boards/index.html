@@ -43,7 +43,7 @@
 <meta name="twitter:description" content="ఇళ్లు, విల్లాలు, అపార్ట్మెంట్ల కోసం నిలయం నేమ్ బోర్డ్స్ — యాక్రిలిక్, స్టీల్ లేదా బ్రాస్లో, తెలుగు-ఇంగ్లీష్ అక్షరాలతో. అభిడ్స్లో తయారీ; ప్రూఫ్ ముందు.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@600;700&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('grafick-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'night':'day');if(t==='night')document.documentElement.setAttribute('data-theme','night')}catch(e){}</script>
 <style>
 :root{
@@ -469,6 +469,43 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 .next a{font-size:16.5px;font-weight:600;line-height:1.35;text-underline-offset:3px;text-decoration-thickness:1px}
 .next span{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 </style>
+<style id="te-legibility">
+/* Telugu legibility: Noto Telugu families, looser leading, no tracking on Telugu text, calmer headings */
+html[lang="te"] body{font-family:'Noto Sans Telugu','Instrument Sans','Segoe UI',system-ui,sans-serif;font-size:17px;line-height:1.8;letter-spacing:0}
+html[lang="te"] .brand-name{font-family:'Anton','Arial Narrow',Impact,sans-serif}
+html[lang="te"] .hero-h1{font-family:'Noto Serif Telugu',Georgia,serif;font-weight:700;font-size:clamp(30px,4.4vw,68px);line-height:1.52;letter-spacing:0;text-transform:none;margin-top:clamp(18px,2.4vw,32px)}
+html[lang="te"] .hero-sub{font-size:17.5px;line-height:1.95;max-width:46ch}
+html[lang="te"] .hero-note{font-size:12.5px;line-height:1.95;letter-spacing:.01em;color:var(--ink);opacity:.85}
+html[lang="te"] .eyebrow{font-family:'Noto Sans Telugu','Instrument Sans',sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.01em;text-transform:none;line-height:1.6}
+html[lang="te"] .mono{font-size:12px;letter-spacing:.01em;text-transform:none;line-height:1.8}
+html[lang="te"] .sheet-top{font-size:11.5px;letter-spacing:.01em;line-height:1.6}
+html[lang="te"] .sheet-cap{font-size:12px;letter-spacing:.01em;line-height:1.9;color:var(--ink);opacity:.85}
+html[lang="te"] .spec dt{font-family:'Noto Sans Telugu',sans-serif;font-size:12px;font-weight:600;letter-spacing:.01em;text-transform:none;line-height:1.7}
+html[lang="te"] .spec dd{font-size:15px;line-height:1.85}
+html[lang="te"] .spec-row{padding:10px 0;gap:3px}
+html[lang="te"] .sec-head h2{font-family:'Noto Serif Telugu',Georgia,serif;font-weight:700;font-size:clamp(24px,3.2vw,36px);line-height:1.5;letter-spacing:0;text-wrap:balance}
+html[lang="te"] .sec-lede{font-size:16.5px;line-height:1.95}
+html[lang="te"] .entry-body h3,html[lang="te"] .tl h3,html[lang="te"] .why h3{font-family:'Noto Serif Telugu',Georgia,serif;font-weight:700;line-height:1.5;letter-spacing:0}
+html[lang="te"] .entry-kicker,html[lang="te"] .tl-n{font-family:'Noto Sans Telugu',sans-serif;font-size:11.5px;letter-spacing:.01em;text-transform:none}
+html[lang="te"] .entry-body>p,html[lang="te"] .tl p,html[lang="te"] .why p{font-size:15.5px;line-height:1.95}
+html[lang="te"] .tl li{padding:clamp(22px,2.6vw,32px) 0;gap:10px}
+html[lang="te"] .faq summary{font-family:'Noto Sans Telugu',sans-serif;font-size:clamp(15.5px,1.5vw,17px);font-weight:600;line-height:1.65;letter-spacing:0;align-items:flex-start;padding-top:20px;padding-bottom:20px}
+html[lang="te"] .faq .ans{padding:0 0 24px 44px}
+html[lang="te"] .faq .ans p{font-size:15.5px;line-height:1.95}
+html[lang="te"] .next a{line-height:1.65}
+html[lang="te"] .next span{letter-spacing:.01em;text-transform:none;font-size:10.5px}
+html[lang="te"] .close h2{font-family:'Noto Serif Telugu',Georgia,serif;font-weight:700;font-size:clamp(24px,3.4vw,38px);line-height:1.5;letter-spacing:0;max-width:24ch}
+html[lang="te"] .close-tel{letter-spacing:.01em}
+html[lang="te"] .ftr h4{font-family:'Noto Sans Telugu',sans-serif;font-size:12px;letter-spacing:.01em;text-transform:none;font-weight:600}
+html[lang="te"] .ftr li a,html[lang="te"] .ftr li span{line-height:1.7}
+html[lang="te"] .btn{line-height:1.45}
+html[lang="te"] .hdr-cta,html[lang="te"] .nav-desk a{line-height:1.5}
+@media (max-width:640px){
+ html[lang="te"] body{font-size:16.5px}
+ html[lang="te"] .hero-h1{font-size:clamp(29px,8.4vw,38px);line-height:1.6}
+ html[lang="te"] .faq .ans{padding-left:0}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">కంటెంట్కి వెళ్లండి</a>
@@ -510,7 +547,7 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 <main id="main">
 
   <div class="wrap">
-    <nav class="bc mono" aria-label="Breadcrumb"><a href="/">హోమ్</a> <i aria-hidden="true">/</i> <b aria-current="page">Name plates</b></nav>
+    <nav class="bc mono" aria-label="Breadcrumb"><a href="/">హోమ్</a> <i aria-hidden="true">/</i> <b aria-current="page">నిలయం నేమ్ బోర్డ్స్</b></nav>
   </div>
 
   <!-- ============ 01 HERO ============ -->
