@@ -28,6 +28,22 @@ a.ghost{border-color:var(--ink);color:var(--ink)}
 a.btn:hover{opacity:.92}
 .foot{margin-top:26px;padding-top:16px;border-top:1px solid var(--rule)}
 </style>
+<style id="mob-fit">
+@media(max-width:460px){
+  .hdr-tools,.nav-desk + .hdr-tools{margin-left:auto}
+  .hdr-in{gap:8px}
+  .brand-name{font-size:18px}
+  .brand-sub{display:none}
+  .rocker-label{display:none}
+  .hdr-cta{white-space:nowrap;padding:0 12px}
+}
+@media(max-width:359px){
+  .hdr .rocker{display:none}
+  .hdr-in{padding:0 12px;gap:6px}
+  .hdr-cta{font-size:12px;padding:0 10px;min-height:42px}
+  .brand-name{font-size:17px}
+}
+</style>
 </head>
 <body>
 <div class="bar"></div>

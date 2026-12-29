@@ -345,7 +345,7 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 
 /* ---------- closing ---------- */
 .close{background:var(--inv-bg);color:var(--inv-fg);border-top:1px solid var(--rule)}
-.close-in{padding:clamp(52px,6.5vw,96px) 0}
+.close-in{padding-top:clamp(52px,6.5vw,96px);padding-bottom:clamp(52px,6.5vw,96px)}
 .close h2{font-size:clamp(26px,4.6vw,46px);line-height:1.08;letter-spacing:-.02em;font-weight:600;max-width:20ch;text-wrap:balance}
 .close-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:clamp(24px,3vw,34px)}
 .close-tel{font-family:var(--font-mono);font-size:14px;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid var(--inv-rule);padding-bottom:3px}
@@ -469,6 +469,22 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 @media(min-width:760px){
   .rl-row{grid-template-columns:minmax(0,.92fr) minmax(0,1.2fr) minmax(0,1.5fr) 96px}
   .rl-p,.rl-head .rl-p{text-align:left}
+}
+</style>
+<style id="mob-fit">
+@media(max-width:460px){
+  .hdr-tools,.nav-desk + .hdr-tools{margin-left:auto}
+  .hdr-in{gap:8px}
+  .brand-name{font-size:18px}
+  .brand-sub{display:none}
+  .rocker-label{display:none}
+  .hdr-cta{white-space:nowrap;padding:0 12px}
+}
+@media(max-width:359px){
+  .hdr .rocker{display:none}
+  .hdr-in{padding:0 12px;gap:6px}
+  .hdr-cta{font-size:12px;padding:0 10px;min-height:42px}
+  .brand-name{font-size:17px}
 }
 </style>
 </head>
