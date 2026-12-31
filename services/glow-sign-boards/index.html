@@ -483,6 +483,9 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 </style>
 <style id="brand-logo">
 .brand-name img{display:block;height:30px;width:auto;max-width:100%}
+.brand-name .logo-night{display:none}
+[data-theme="night"] .brand-name .logo-day{display:none}
+[data-theme="night"] .brand-name .logo-night{display:block}
 .ftr-brand .brand-name img{display:block;height:38px;width:auto}
 @media (max-width:640px){.brand-name img{height:26px}.ftr-brand .brand-name img{height:34px}}
 </style>
@@ -493,7 +496,7 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 <header class="hdr" data-od-id="site-header">
   <div class="hdr-in">
     <a class="brand" href="/" aria-label="Grafick Signs, home">
-      <span class="brand-name"><img src="/assets/grafick-logo.png" alt="Grafick Signs" width="100" height="30" decoding="async"></span>
+      <span class="brand-name"><img class="logo-day" src="/assets/grafick-logo-black.png" alt="Grafick Signs" width="100" height="30" decoding="async"><img class="logo-night" src="/assets/grafick-logo-white.png" alt="" aria-hidden="true" width="100" height="30" decoding="async"></span>
       <span class="brand-sub">SIGNAGE · HYDERABAD</span>
     </a>
     <nav class="nav-desk" aria-label="Primary">
@@ -784,7 +787,7 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
   <div class="wrap">
     <div class="ftr-grid">
       <div class="ftr-brand">
-        <span class="brand-name"><img src="/assets/grafick-logo.png" alt="Grafick Signs" width="100" height="30" decoding="async"></span>
+        <span class="brand-name"><img class="logo-day" src="/assets/grafick-logo-black.png" alt="Grafick Signs" width="100" height="30" decoding="async"><img class="logo-night" src="/assets/grafick-logo-white.png" alt="" aria-hidden="true" width="100" height="30" decoding="async"></span>
         <p>Grafick is a signage manufacturer and installation studio in Abids, Hyderabad, working since 2014. Design, fabrication and installation under one roof.</p>
         <address>Hanuman Tekdi, Abids<br>Hyderabad 500001, Telangana<br>Workshop at the same address</address>
       </div>
