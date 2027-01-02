@@ -473,6 +473,8 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 .toolacts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:4px;padding-top:18px;border-top:1px solid var(--rule)}
 .toolnote{font-size:13px;line-height:1.55;color:var(--muted);max-width:64ch;margin-top:10px}
 @media(max-width:760px){.toolform{grid-template-columns:1fr}.toolform .field:nth-child(2){border-top:1px solid var(--rule)}}
+.toolform .field.wide{grid-column:1 / -1}
+.toolform .field[hidden]{display:none}
 </style>
 <style id="mob-fit">
 @media(max-width:460px){
@@ -608,7 +610,7 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
               <option value="Café / bakery / restaurant">Café / bakery / restaurant</option>
               <option value="Kirana / provision / retail">Kirana / provision / retail</option>
               <option value="Gym / fitness studio">Gym / fitness studio</option>
-              <option value="Office / other">Office / other</option>
+              <option value="Other">Other — type it below</option>
             </select>
           </div>
         </div>
@@ -636,6 +638,10 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
         <div class="field">
           <label class="field-lab" for="photoHint">A frontage photo helps <b>send it in the chat</b></label>
           <p class="toolnote">Not required. If you have a photo of the shop front, send it in the WhatsApp chat after your message — we make the concept fit your wall.</p>
+        </div>
+        <div class="field wide" id="otherField" hidden>
+          <label class="field-lab" for="shopTypeOther">Your shop type <b>tell us</b></label>
+          <input id="shopTypeOther" name="shopTypeOther" type="text" maxlength="60" placeholder="e.g. Hardware store, textile showroom, electronics" data-od-id="tool-type-other">
         </div>
       </form>
 
@@ -830,12 +836,21 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
 
 <script>
 (function(){
-  var ids = ['shopName','shopType','boardStyle','area','frontage'];
+  var ids = ['shopName','shopType','boardStyle','area','frontage','shopTypeOther'];
   var go = document.getElementById('toolGo');
+  var typeSel = document.getElementById('shopType');
+  var otherWrap = document.getElementById('otherField');
+  var otherIn = document.getElementById('shopTypeOther');
   function val(id){ var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; }
+  function toggleOther(){
+    var isOther = typeSel.value === 'Other';
+    otherWrap.hidden = !isOther;
+    if (!isOther) otherIn.value = '';
+  }
   function build(){
     var msg = 'Hi Grafick, please send a free sign board design concept.';
     var shop = val('shopName'), type = val('shopType'), style = val('boardStyle'), area = val('area'), front = val('frontage');
+    if (type === 'Other') { var o = val('shopTypeOther'); type = o ? 'Other — ' + o : 'Other'; }
     if (shop) msg += ' Shop: ' + shop + '.';
     if (type) msg += ' Type: ' + type + '.';
     if (style) msg += ' Style: ' + style + '.';
@@ -850,6 +865,8 @@ input[type="range"]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px var(--p
     el.addEventListener('input', build);
     el.addEventListener('change', build);
   });
+  typeSel.addEventListener('change', toggleOther);
+  toggleOther();
   build();
 })();
 </script>
